@@ -6923,7 +6923,7 @@
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-11-20T01:16:24+00:00",
+          "retrieved_at": "2026-12-03T20:09:51+00:00",
           "source_id": "wikidata:Q24868772",
           "source_updated_at": "2026-07-11T05:38:21Z",
           "source_url": "https://www.wikidata.org/wiki/Q24868772"
@@ -6935,7 +6935,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-20T01:16:24+00:00"
+      "updated_at": "2026-12-03T20:09:52+00:00"
     },
     {
       "admissionRequired": false,
@@ -19225,7 +19225,7 @@
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-11-20T01:16:24+00:00",
+          "retrieved_at": "2026-12-03T20:09:51+00:00",
           "source_id": "wikidata:Q106852610",
           "source_updated_at": "2026-11-09T22:28:30Z",
           "source_url": "https://www.wikidata.org/wiki/Q106852610"
@@ -19237,7 +19237,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-20T01:16:24+00:00"
+      "updated_at": "2026-12-03T20:09:52+00:00"
     },
     {
       "admissionRequired": false,
@@ -21328,6 +21328,6 @@
       "updated_at": "2026-11-08T02:31:20+00:00"
     }
   ],
-  "revision": 211,
+  "revision": 212,
   "schema_version": 1
 }
