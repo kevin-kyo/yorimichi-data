@@ -1,0 +1,262 @@
+{
+  "checked_on": "2026-12-16",
+  "title": "近所に残る見どころ",
+  "base_revision": 228,
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "places": [
+    {
+      "id": "osm:node:10564425304",
+      "name": "中本一稲荷神社",
+      "clue": "祠",
+      "reveal_text": "中野坂上近くの住宅街に、中本一稲荷神社の小さな社がある。通りから石の鳥居を探すと、家並みの間に町のお稲荷さんが見つかる。",
+      "references": [
+        "https://ruins.niyas.net/tokyo/nakano/chuo-nakahonichi.html",
+        "https://nakano-tobu.securesite.jp/choukai_map.html"
+      ]
+    },
+    {
+      "id": "osm:node:4590351894",
+      "name": "高取稲荷大明神",
+      "clue": "間",
+      "reveal_text": "春日の高層ビルの裏へ回ると、建物の谷間に高取稲荷の鳥居と小さな社がある。通りから少し外れた場所に残るお稲荷さん。",
+      "references": [
+        "https://sanpo-nikki.com/shrine/takatoriinari/"
+      ]
+    },
+    {
+      "id": "osm:node:4910404421",
+      "name": "豊栄稲荷大明神",
+      "clue": "申",
+      "reveal_text": "金王八幡宮の隣の稲荷に、十三基の庚申塔が集められている。三猿だけ、文字だけなど、石ごとに彫られた姿が異なる。",
+      "references": [
+        "https://www.tesshow.jp/shibuya/shrine_shibuya_toyosaka.html",
+        "https://president.jp/articles/-/109074?page=2"
+      ]
+    },
+    {
+      "id": "osm:node:6019602281",
+      "name": "愛宕神社",
+      "clue": "金",
+      "reveal_text": "田柄の愛宕神社では、かつて火よけを願う人が祭りで金魚を持ち帰った。境内の水神宮の碑には、用水を引いて造った池の面影が残る。",
+      "references": [
+        "https://tesshow.jp/nerima/shrine_tagara_atago.html",
+        "https://saginomiya-jinja.com/kenmu/"
+      ]
+    },
+    {
+      "id": "osm:way:1082560794",
+      "name": "あやめ第二公園",
+      "clue": "球",
+      "reveal_text": "日本橋中洲の高架下にある、ボール遊びの区画を備えた公園。改修工事のため現在は全域に立ち入れない。",
+      "references": [
+        "https://nakasu-chokai.org/ayame2-koji-2026/",
+        "https://parknavi.jp/chuo/164.html"
+      ],
+      "opening_hours": "off",
+      "hours_note": "公園全域が令和8年11月16日から改修のため休止。再開を確認後に更新。"
+    },
+    {
+      "id": "osm:way:118268900",
+      "name": "名主の滝公園",
+      "clue": "涼",
+      "reveal_text": "王子村の名主が、滝を造り茶を育てた屋敷の跡。今は斜面と池のある公園で、工事中は開いている園路から庭を眺められる。",
+      "references": [
+        "https://kanko.city.kita.lg.jp/spot/378-2/",
+        "https://www.city.kita.lg.jp/parks/news/1018573/1020511.html"
+      ]
+    },
+    {
+      "id": "osm:way:1280766066",
+      "name": "松島二丁目第二公園",
+      "clue": "盆",
+      "reveal_text": "松島の住宅街にある遊び場。普段はすべり台やブランコのある近所の広場で、夏には町の盆踊り会場にもなる。",
+      "references": [
+        "https://iko-yo.net/facilities/175620"
+      ]
+    },
+    {
+      "id": "osm:way:155173124",
+      "name": "若洲公園",
+      "clue": "基",
+      "reveal_text": "若洲の風力発電施設の跡地は、大型遊具のある広場へ生まれ変わる予定。多目的広場は改修中で、開園に向け整備が進む。",
+      "references": [
+        "https://www.city.koto.lg.jp/470604/wakasu/oogatayuugu.html",
+        "https://www.city.koto.lg.jp/470604/wakasu/news.html"
+      ],
+      "opening_hours": "off",
+      "hours_note": "区立若洲公園の主な到着先である多目的広場は工事期間中全面閉鎖。令和9年4月再開予定。若洲海浜公園は別レコード。"
+    },
+    {
+      "id": "osm:way:156575113",
+      "name": "亀戸浅間公園",
+      "clue": "植",
+      "reveal_text": "亀戸浅間公園では、遊具やベンチの改修とともにクロマツやヤマザクラなどを植える工事が進む。広場の利用は工事が終わってから。",
+      "references": [
+        "https://www.city.koto.lg.jp/470602/r8koujigenba/2026kameidosengen.html"
+      ],
+      "opening_hours": "off",
+      "hours_note": "改修期間中は遊具エリアを目的地に案内しない。令和9年3月下旬までの予定。公衆便所は利用可。"
+    },
+    {
+      "id": "osm:way:158319653",
+      "name": "菅原神社",
+      "clue": "台",
+      "reveal_text": "成増五丁目の菅原神社は、石段を上がった台地にある。入口から境内へ進むと、住宅街の道との高低差が分かる。",
+      "references": [
+        "https://tenjinsama-meguri.tokyo/tokyo_tenjinsama/213/",
+        "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/13/130000352900.html"
+      ]
+    },
+    {
+      "id": "osm:way:209465552",
+      "name": "戸山公園",
+      "clue": "峰",
+      "reveal_text": "山手線内で最も標高が高いとされる箱根山。かつて尾張徳川家の庭園に造られた築山で、高さは四十四・六メートル。工事区間は現地の案内に従おう。",
+      "references": [
+        "https://www.gotokyo.org/jp/spot/425/index.html",
+        "https://www.tokyo-park.or.jp/park/toyama/news/2026/12_12.html"
+      ]
+    },
+    {
+      "id": "osm:way:217379232",
+      "name": "大島五丁目公園",
+      "clue": "砂",
+      "reveal_text": "大島五丁目の住宅街にある公園。低い遊具や砂場のある広場が、家並みの間に小さく開けている。",
+      "references": [
+        "https://www.city.koto.lg.jp/470601/shisetsuannai/kokyo/koen/kuritsukoen/16466.html",
+        "https://mamasky.jp/item/2898/information"
+      ]
+    },
+    {
+      "id": "osm:way:261330745",
+      "name": "東陽公園",
+      "clue": "滑",
+      "reveal_text": "東陽町駅の近くにある東陽公園。高いところから急な斜面を滑り降りる、ひときわ目を引くすべり台がある。",
+      "references": [
+        "https://koto.mypl.net/article/park_koto/15153",
+        "https://portal.brightone.co.jp/spot/8855/"
+      ]
+    },
+    {
+      "id": "osm:way:326480266",
+      "name": "多摩川玉川公園",
+      "clue": "堤",
+      "reveal_text": "玉堤の多摩川河川敷にある公園。堤防の足元に遊び場と原っぱが広がり、岸に向かって視界が開ける。",
+      "references": [
+        "https://www.city.setagaya.lg.jp/02075/9124.html",
+        "https://tekesuke.com/tamagawagyokusenkouen/"
+      ]
+    },
+    {
+      "id": "osm:way:611278087",
+      "name": "あやめ第一公園",
+      "clue": "陰",
+      "reveal_text": "日本橋中洲のあやめ第一公園は、首都高の高架が屋根のように覆う広場。通りの明るさから一歩入ると、印象が変わる。",
+      "references": [
+        "https://www.city.chuo.lg.jp/documents/5488/r7_4kouenannaizu.pdf",
+        "https://parknavi.jp/chuo/164.html"
+      ]
+    },
+    {
+      "id": "osm:way:627424795",
+      "name": "菅刈公園",
+      "clue": "復",
+      "reveal_text": "菅刈公園の日本庭園は、旧西郷邸の庭を発掘資料などから一部復元したもの。和館の開館中は池と滝のある庭を眺められる。",
+      "references": [
+        "https://www.city.meguro.tokyo.jp/douro/shisetsu/sports/sugekari.html",
+        "https://www.city.meguro.tokyo.jp/midori/shigoto/kouen/sugekari-rinobe.html"
+      ]
+    },
+    {
+      "id": "osm:way:655914297",
+      "name": "板橋交通公園",
+      "clue": "乗",
+      "reveal_text": "自転車で交通ルールを練習でき、都電と都バスの実物展示でも親しまれた公園。現在は園地の再整備中で、貸出と展示は休止している。",
+      "references": [
+        "https://www.city.itabashi.tokyo.jp/1014983/1015442/1014984/1015639.html",
+        "https://kondou-takahiro.com/news261207/"
+      ],
+      "opening_hours": "off",
+      "hours_note": "園地の再整備に伴い展示と乗り物の利用休止。令和9年3月までの予定。"
+    },
+    {
+      "id": "osm:way:666629257",
+      "name": "高森公園",
+      "clue": "漫",
+      "reveal_text": "高森公園の隣には森下文化センターがあり、『のらくろ』の作者・田河水泡を紹介する展示室が入る。公園から漫画ゆかりの街へつながる。",
+      "references": [
+        "https://www.city.koto.lg.jp/470601/shisetsuannai/kokyo/koen/kuritsukoen/16364.html",
+        "https://f-kurashi.tokyo/takamori-park/"
+      ]
+    },
+    {
+      "id": "osm:way:669701743",
+      "name": "下河原公園",
+      "clue": "鬼",
+      "reveal_text": "東綾瀬の下河原公園では、岩山と大きな顔が遊び場の目印。夏の水遊びの時期が過ぎても、不思議な造形は園内に残る。",
+      "references": [
+        "https://www.adachi-asahi.jp/?p=44310",
+        "https://www.city.adachi.tokyo.jp/k-iji/takosan.html"
+      ]
+    },
+    {
+      "id": "osm:way:688370325",
+      "name": "あみだ橋公園",
+      "clue": "弥",
+      "reveal_text": "あみだ橋の名は、今は地下に隠れた西新井堀に架かっていた橋から。公園の広場は休止中だが、街角に橋の名が残っている。",
+      "references": [
+        "https://www.city.adachi.tokyo.jp/pickup/mysterytour-nishiarai.html",
+        "https://www.city.adachi.tokyo.jp/midori/amida.html"
+      ],
+      "opening_hours": "off",
+      "hours_note": "公園広場は仮設児童相談所のため休止。通り抜けとトイレの利用は可能。"
+    },
+    {
+      "id": "osm:way:710596681",
+      "name": "千住公園",
+      "clue": "輪",
+      "reveal_text": "千住大川町の公園に、丸いじゃぶじゃぶ池がある。色の違うパーゴラが輪を描き、夏の水遊び場を囲んでいる。",
+      "references": [
+        "https://iko-yo.net/facilities/92256",
+        "https://www.gikai-adachi.jp/voices/GikaiDoc/attach/Nittei/Nt7132_20250821houkoku03.pdf"
+      ]
+    },
+    {
+      "id": "osm:way:740887956",
+      "name": "稲荷大明神",
+      "clue": "重",
+      "reveal_text": "北区豊島の「いなり通り」に面した小さな稲荷。道の入口と社殿前に鳥居があり、正面から見ると重なって見える。",
+      "references": [
+        "https://sanpo-nikki.com/shrine/toshima1_inari/"
+      ]
+    },
+    {
+      "id": "osm:way:777601032",
+      "name": "小島八幡神社",
+      "clue": "郷",
+      "reveal_text": "西葛西の住宅街にある小島八幡神社。かつてこの辺りにあった小島町の鎮守で、今も名前に昔の町名が残る。",
+      "references": [
+        "https://tesshow.jp/edogawa/shrine_wkasai_hachiman.html"
+      ]
+    },
+    {
+      "id": "osm:way:91596806",
+      "name": "飯倉公園",
+      "clue": "柵",
+      "reveal_text": "飯倉保育園に隣り合う公園で、遊具広場を囲む竹柵を探してみよう。その内側には、芝生とカラフルな遊具がある。",
+      "references": [
+        "https://www.city.minato.tokyo.jp/shisetsu/koen/azabu/11.html"
+      ]
+    },
+    {
+      "id": "osm:way:961273462",
+      "name": "愛宕神社",
+      "clue": "茶",
+      "reveal_text": "大島二丁目の愛宕神社は、俳人の小林一茶が一時住んだと伝わる場所。今も通り沿いに登録文化財の石の鳥居が立つ。",
+      "references": [
+        "https://www.tesshow.jp/koto/shrine_oshima_atago.html",
+        "https://goshuin.net/atago-oojima/"
+      ]
+    }
+  ]
+}

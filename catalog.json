@@ -330,12 +330,13 @@
         "longitude": 139.6854014
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "祠",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:10564425304",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "中野坂上近くの住宅街に、中本一稲荷神社の小さな社がある。通りから石の鳥居を探すと、家並みの間に町のお稲荷さんが見つかる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "中本一稲荷神社",
       "nearest_stations": [
         {
@@ -417,7 +418,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -2506,12 +2507,13 @@
         "longitude": 139.7522929
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "間",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:4590351894",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "春日の高層ビルの裏へ回ると、建物の谷間に高取稲荷の鳥居と小さな社がある。通りから少し外れた場所に残るお稲荷さん。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "高取稲荷大明神",
       "nearest_stations": [
         {
@@ -2611,7 +2613,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -2777,12 +2779,13 @@
         "longitude": 139.7379926
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "申",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:4910404421",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "金王八幡宮の隣の稲荷に、十三基の庚申塔が集められている。三猿だけ、文字だけなど、石ごとに彫られた姿が異なる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "豊栄稲荷大明神",
       "nearest_stations": [
         {
@@ -2882,7 +2885,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -3190,12 +3193,13 @@
         "longitude": 139.6437764
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "金",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:6019602281",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "田柄の愛宕神社では、かつて火よけを願う人が祭りで金魚を持ち帰った。境内の水神宮の碑には、用水を引いて造った池の面影が残る。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "愛宕神社",
       "nearest_stations": [
         {
@@ -3250,7 +3254,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -6128,12 +6132,13 @@
         "longitude": 139.79124235
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "球",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1082560794",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "日本橋中洲の高架下にある、ボール遊びの区画を備えた公園。改修工事のため現在は全域に立ち入れない。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "あやめ第二公園",
       "nearest_stations": [
         {
@@ -6193,7 +6198,7 @@
           "station_id": "osm:relation:9533599:JR-East.ChuoSobuLocal:241867419"
         }
       ],
-      "openingHours": "24/7",
+      "openingHours": "off",
       "railway_lines": [
         "Toei.Shinjuku",
         "TokyoMetro.Hanzomon",
@@ -6224,7 +6229,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -6359,12 +6364,13 @@
         "longitude": 139.7324901
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "涼",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:118268900",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "王子村の名主が、滝を造り茶を育てた屋敷の跡。今は斜面と池のある公園で、工事中は開いている園路から庭を眺められる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "名主の滝公園",
       "nearest_stations": [
         {
@@ -6410,7 +6416,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -6646,12 +6652,13 @@
         "longitude": 139.86260385
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "盆",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1280766066",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "松島の住宅街にある遊び場。普段はすべり台やブランコのある近所の広場で、夏には町の盆踊り会場にもなる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "松島二丁目第二公園",
       "nearest_stations": [
         {
@@ -6688,7 +6695,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -8090,15 +8097,16 @@
         "longitude": 139.8331143
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "基",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:155173124",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "若洲の風力発電施設の跡地は、大型遊具のある広場へ生まれ変わる予定。多目的広場は改修中で、開園に向け整備が進む。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "若洲公園",
       "nearest_stations": [],
-      "openingHours": null,
+      "openingHours": "off",
       "railway_lines": [],
       "source": "osm-curated",
       "source_licenses": [
@@ -8121,7 +8129,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -8193,12 +8201,13 @@
         "longitude": 139.84460687408196
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "植",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:156575113",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "亀戸浅間公園では、遊具やベンチの改修とともにクロマツやヤマザクラなどを植える工事が進む。広場の利用は工事が終わってから。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "亀戸浅間公園",
       "nearest_stations": [
         {
@@ -8218,7 +8227,7 @@
           "station_id": "osm:relation:10312423:JR-East.ChuoSobuLocal:7865838627"
         }
       ],
-      "openingHours": null,
+      "openingHours": "off",
       "railway_lines": [
         "Toei.Shinjuku",
         "JR-East.ChuoSobuLocal"
@@ -8244,7 +8253,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -8733,12 +8742,13 @@
         "longitude": 139.6314001
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "台",
       "discoveryScore": 73,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:158319653",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "成増五丁目の菅原神社は、石段を上がった台地にある。入口から境内へ進むと、住宅街の道との高低差が分かる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "菅原神社",
       "nearest_stations": [
         {
@@ -8794,7 +8804,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-14T08:35:02+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -10391,12 +10401,13 @@
         "longitude": 139.7125781
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "峰",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:209465552",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "山手線内で最も標高が高いとされる箱根山。かつて尾張徳川家の庭園に造られた築山で、高さは四十四・六メートル。工事区間は現地の案内に従おう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "戸山公園",
       "nearest_stations": [
         {
@@ -10487,7 +10498,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -10507,12 +10518,13 @@
         "longitude": 139.8356111
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "砂",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:217379232",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "大島五丁目の住宅街にある公園。低い遊具や砂場のある広場が、家並みの間に小さく開けている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "大島五丁目公園",
       "nearest_stations": [
         {
@@ -10558,7 +10570,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -11543,12 +11555,13 @@
         "longitude": 139.8158959
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "滑",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:261330745",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "東陽町駅の近くにある東陽公園。高いところから急な斜面を滑り降りる、ひときわ目を引くすべり台がある。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "東陽公園",
       "nearest_stations": [
         {
@@ -11585,7 +11598,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -12550,12 +12563,13 @@
         "longitude": 139.6541622
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "堤",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:326480266",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "玉堤の多摩川河川敷にある公園。堤防の足元に遊び場と原っぱが広がり、岸に向かって視界が開ける。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "多摩川玉川公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -12581,7 +12595,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -16419,12 +16433,13 @@
         "longitude": 139.7904865
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "陰",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:611278087",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "日本橋中洲のあやめ第一公園は、首都高の高架が屋根のように覆う広場。通りの明るさから一歩入ると、印象が変わる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "あやめ第一公園",
       "nearest_stations": [
         {
@@ -16524,7 +16539,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -17094,12 +17109,13 @@
         "longitude": 139.6938144
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "復",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:627424795",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "菅刈公園の日本庭園は、旧西郷邸の庭を発掘資料などから一部復元したもの。和館の開館中は池と滝のある庭を眺められる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "菅刈公園",
       "nearest_stations": [
         {
@@ -17172,7 +17188,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -17381,12 +17397,13 @@
         "longitude": 139.69521045
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "乗",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:655914297",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "自転車で交通ルールを練習でき、都電と都バスの実物展示でも親しまれた公園。現在は園地の再整備中で、貸出と展示は休止している。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "板橋交通公園",
       "nearest_stations": [
         {
@@ -17414,7 +17431,7 @@
           "station_id": "osm:node:5135163747:Toei.Mita:8036354556"
         }
       ],
-      "openingHours": null,
+      "openingHours": "off",
       "railway_lines": [
         "TokyoMetro.Fukutoshin",
         "TokyoMetro.Yurakucho",
@@ -17441,7 +17458,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -17659,12 +17676,13 @@
         "longitude": 139.80262104624524
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "漫",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:666629257",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "高森公園の隣には森下文化センターがあり、『のらくろ』の作者・田河水泡を紹介する展示室が入る。公園から漫画ゆかりの街へつながる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "高森公園",
       "nearest_stations": [
         {
@@ -17728,7 +17746,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -17800,12 +17818,13 @@
         "longitude": 139.83441095
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "鬼",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:669701743",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "東綾瀬の下河原公園では、岩山と大きな顔が遊び場の目印。夏の水遊びの時期が過ぎても、不思議な造形は園内に残る。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "下河原公園",
       "nearest_stations": [
         {
@@ -17842,7 +17861,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -17977,15 +17996,16 @@
         "longitude": 139.77579455
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "弥",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:688370325",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "あみだ橋の名は、今は地下に隠れた西新井堀に架かっていた橋から。公園の広場は休止中だが、街角に橋の名が残っている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "あみだ橋公園",
       "nearest_stations": [],
-      "openingHours": null,
+      "openingHours": "off",
       "railway_lines": [],
       "source": "osm-curated",
       "source_licenses": [
@@ -18008,7 +18028,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -18612,12 +18632,13 @@
         "longitude": 139.7973328
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "輪",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:710596681",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "千住大川町の公園に、丸いじゃぶじゃぶ池がある。色の違うパーゴラが輪を描き、夏の水遊び場を囲んでいる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "千住公園",
       "nearest_stations": [
         {
@@ -18663,7 +18684,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -18836,12 +18857,13 @@
         "longitude": 139.7419404
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "重",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:740887956",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "北区豊島の「いなり通り」に面した小さな稲荷。道の入口と社殿前に鳥居があり、正面から見ると重なって見える。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "稲荷大明神",
       "nearest_stations": [
         {
@@ -18878,7 +18900,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -19440,12 +19462,13 @@
         "longitude": 139.85177975
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "郷",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:777601032",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "西葛西の住宅街にある小島八幡神社。かつてこの辺りにあった小島町の鎮守で、今も名前に昔の町名が残る。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "小島八幡神社",
       "nearest_stations": [
         {
@@ -19482,7 +19505,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": true,
@@ -20358,12 +20381,13 @@
         "longitude": 139.74383360000002
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "柵",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:91596806",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "飯倉保育園に隣り合う公園で、遊具広場を囲む竹柵を探してみよう。その内側には、芝生とカラフルな遊具がある。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "飯倉公園",
       "nearest_stations": [
         {
@@ -20454,7 +20478,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -21035,12 +21059,13 @@
         "longitude": 139.8233399
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "茶",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:961273462",
-      "interestReason": "街の文化に触れる、編集選定の寺社。",
+      "interestReason": "大島二丁目の愛宕神社は、俳人の小林一茶が一時住んだと伝わる場所。今も通り沿いに登録文化財の石の鳥居が立つ。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T15:02:26+00:00",
       "name": "愛宕神社",
       "nearest_stations": [
         {
@@ -21095,7 +21120,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T15:02:26+00:00"
     },
     {
       "admissionRequired": false,
@@ -21449,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 228,
+  "revision": 229,
   "schema_version": 1
 }
