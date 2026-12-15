@@ -1,0 +1,242 @@
+{
+  "checked_on": "2026-12-15",
+  "title": "水辺に残る街の記憶",
+  "base_revision": 224,
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "places": [
+    {
+      "id": "osm:relation:14235095",
+      "name": "隅田公園",
+      "clue": "庭",
+      "reveal_text": "向島側の隅田公園には旧水戸藩邸に由来する池の庭がある。園内の水辺から、背後にそびえる東京スカイツリーも見上げてみよう。",
+      "references": [
+        "https://visit-sumida.jp/spot/6133/",
+        "https://www.city.sumida.lg.jp/sisetu_info/kouen/kunai_park_annai/sumida_park/park33.html"
+      ]
+    },
+    {
+      "id": "osm:relation:19862716",
+      "name": "代々木公園",
+      "clue": "鳥",
+      "reveal_text": "広い代々木公園の一角に日本初のバードサンクチュアリ。野鳥が好む実のなる木が植えられている。柵の外からそっと耳をすませてみよう。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/yoyogi/index.html"
+      ]
+    },
+    {
+      "id": "osm:relation:3942802",
+      "name": "亀戸中央公園",
+      "clue": "刻",
+      "reveal_text": "亀戸中央公園のA地区では、遊び場の向こうに時計塔が立つ。かつてこの一帯を占めていたのは工場だった。",
+      "references": [
+        "https://tokyo-eastpark.com/parksearch/kameido"
+      ]
+    },
+    {
+      "id": "osm:way:105746222",
+      "name": "見次公園",
+      "clue": "湧",
+      "reveal_text": "坂の下の見次公園には、自然の湧き水をたたえる池がある。岸を歩くと、住宅街の中に開けた水面を眺められる。",
+      "references": [
+        "https://www.city.itabashi.tokyo.jp/bousai/toshikeiakku/kotsu/1044242/1044341.html"
+      ]
+    },
+    {
+      "id": "osm:way:1282822210",
+      "name": "一の橋公園",
+      "clue": "幕",
+      "reveal_text": "古川の両岸を結ぶ一の橋公園。水が壁を伝う水幕壁泉など、湧き水を生かした設備が園内に点在する。",
+      "references": [
+        "https://www.city.minato.tokyo.jp/shisetsu/koen/azabu/12.html"
+      ]
+    },
+    {
+      "id": "osm:way:130923279",
+      "name": "天沼弁天池公園",
+      "clue": "沼",
+      "reveal_text": "荻窪駅の北にある園内の小さな池。桃園川の源の一つだった旧天沼弁天池をしのび、場所を少し移して再現したもの。",
+      "references": [
+        "https://www.city.suginami.tokyo.jp/documents/2803/sg1800-2.pdf",
+        "https://www.suginamigaku.org/2019/10/ankyo-sanpo.html"
+      ]
+    },
+    {
+      "id": "osm:way:134796979",
+      "name": "中川公園",
+      "clue": "浄",
+      "reveal_text": "中川公園の緑の下には、下水をきれいにする施設がある。処理場の上を公園にして生まれた緑地を歩いてみよう。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/nakagawa/index.html"
+      ]
+    },
+    {
+      "id": "osm:way:135154427",
+      "name": "しながわ中央公園",
+      "clue": "霧",
+      "reveal_text": "しながわ中央公園には「霧の噴水広場」と「山の噴水広場」がある。芝生を挟んで、水を使った二つの広場を探してみよう。",
+      "references": [
+        "https://shinagawapark-nts.com/shinacyu.html",
+        "https://www.city.shinagawa.tokyo.jp/shisetsu/chiikishisetsu/1008264/1008270.html"
+      ]
+    },
+    {
+      "id": "osm:way:145408909",
+      "name": "日比谷公園",
+      "clue": "濠",
+      "reveal_text": "日比谷見附跡の石垣を足元から見てみよう。江戸城の門を守っていた濠の一部が、今の心字池として残っている。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/hibiya/"
+      ]
+    },
+    {
+      "id": "osm:way:1537640345",
+      "name": "我善坊横川省三記念公園",
+      "clue": "蟹",
+      "reveal_text": "麻布台の新しい公園に、以前の公園の「かにタイル」がレプリカで戻ってきた。園内にはカエルの水飲みもある。",
+      "references": [
+        "https://www.city.minato.tokyo.jp/shisetsu/koen/azabu/16.html"
+      ]
+    },
+    {
+      "id": "osm:way:156321296",
+      "name": "足立区立新田わくわく水辺広場公園",
+      "clue": "湿",
+      "reveal_text": "荒川の河川敷に、深さも広さも異なる四つの池が水路でつながっている。中流部の木道から水辺を眺めてみよう。",
+      "references": [
+        "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/sinndennwakuwaku.html"
+      ]
+    },
+    {
+      "id": "osm:way:157812973",
+      "name": "隅田川神社",
+      "clue": "錨",
+      "reveal_text": "隅田川の水運を守る水神さま。境内には石の亀や船の錨があり、川を行き交った人たちとのつながりを伝えている。",
+      "references": [
+        "https://visit-sumida.jp/spot/6131/"
+      ]
+    },
+    {
+      "id": "osm:way:185258164",
+      "name": "尾久の原公園",
+      "clue": "蜻",
+      "reveal_text": "工場跡が、水辺の草が茂る広い原っぱになった。湿地の縁を歩くと、トンボが集まる草地と水面の境目が見えてくる。",
+      "references": [
+        "https://tokyo-eastpark.com/parksearch/ogunohara",
+        "https://www.tokyo-park.or.jp/park/ogunohara/index.html"
+      ]
+    },
+    {
+      "id": "osm:way:219476464",
+      "name": "小菅東スポーツ公園",
+      "clue": "屋",
+      "reveal_text": "小菅水再生センターの屋上に上がると、日本庭園と芝生の広場が広がる。歩いている足元では下水が処理されている。",
+      "references": [
+        "https://www2.city.katsushika.lg.jp/institution/1000096/1006891.html"
+      ]
+    },
+    {
+      "id": "osm:way:22823726",
+      "name": "豊洲公園",
+      "clue": "芝",
+      "reveal_text": "晴海運河に面した豊洲公園。芝生の端に立つと、対岸まで視界が開け、水辺を行き交う船が見えることも。",
+      "references": [
+        "https://toyosugururi.jp/about/park.html",
+        "https://koto-kanko.jp/tourism/detail_spot.php?sid=S00204"
+      ]
+    },
+    {
+      "id": "osm:way:242000513",
+      "name": "赤羽自然観察公園",
+      "clue": "谷",
+      "reveal_text": "赤羽の住宅街から谷あいの公園へ。谷から湧く水と湿地を残すため、自然観察を中心とした公園になった。",
+      "references": [
+        "https://www.city.kita.lg.jp/parks/list/1009539/1009540.html"
+      ]
+    },
+    {
+      "id": "osm:way:257863847",
+      "name": "新左近川親水公園",
+      "clue": "漕",
+      "reveal_text": "左近川の水面にはカヌーのコースがある。水辺の散歩道から、細長く伸びる練習コースを眺めてみよう。",
+      "references": [
+        "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/promotion/midokoro/shinsakongawa-park.html"
+      ]
+    },
+    {
+      "id": "osm:way:261331239",
+      "name": "木場親水公園",
+      "clue": "筏",
+      "reveal_text": "掘割の脇に立つ、筏を操る職人「川並」の像。木の橋や和船とともに、材木が水路を行き交った木場の面影を伝えている。",
+      "references": [
+        "https://www.city.koto.lg.jp/470705/machizukuri/kasenkoen/shinsuikoen/17624.html"
+      ]
+    },
+    {
+      "id": "osm:way:331512370",
+      "name": "蘇峰公園",
+      "clue": "筆",
+      "reveal_text": "評論家・徳富蘇峰の居宅だった「山王草堂」の跡。入口の二本のイチョウを過ぎると、池と流れのある庭が広がる。",
+      "references": [
+        "https://www.city.ota.tokyo.jp/shisetsu/park/sohou.html"
+      ]
+    },
+    {
+      "id": "osm:way:37193528",
+      "name": "塚山公園",
+      "clue": "縄",
+      "reveal_text": "縄文時代の遺跡に由来する塚山公園。園内には地面を掘り下げて建てた竪穴住居の復元があり、当時の暮らしを思い浮かべられる。",
+      "references": [
+        "https://www.tatemonoen.jp/special/images/2021/sp_jomon_2021.pdf",
+        "https://www.toriado.co.jp/1691/"
+      ]
+    },
+    {
+      "id": "osm:way:38177717",
+      "name": "妙正寺公園",
+      "clue": "源",
+      "reveal_text": "妙正寺川の源となる妙正寺池。公園の池で、ここから始まる川の水を眺められる。",
+      "references": [
+        "https://www.gotokyo.org/jp/spot/941/index.html"
+      ]
+    },
+    {
+      "id": "osm:way:562111712",
+      "name": "新木場公園",
+      "clue": "湾",
+      "reveal_text": "新木場駅の近く、岸辺に出ると東京湾の水面が広がる。海側へひらけた園路は、駅前の景色からひと息つける場所。",
+      "references": [
+        "https://www.gotokyo.org/jp/spot/1169/index.html",
+        "https://www.tokyo-park.or.jp/park/shinkiba/index.html"
+      ]
+    },
+    {
+      "id": "osm:way:691546714",
+      "name": "教育の森公園",
+      "clue": "学",
+      "reveal_text": "教育の森公園は、筑波大学の前身である東京教育大学の跡地。かつて学生が行き交った場所に、今は緑の広場が広がる。",
+      "references": [
+        "https://www.city.bunkyo.lg.jp/b036/p004894.html"
+      ]
+    },
+    {
+      "id": "osm:way:744348814",
+      "name": "増上寺",
+      "clue": "地",
+      "reveal_text": "増上寺の境内の一角には、赤い帽子や風車を添えた小さな地蔵が並ぶ。「千躰子育地蔵尊」と呼ばれている。",
+      "references": [
+        "https://www.zojoji.or.jp/keidai/",
+        "https://www.zojoji.or.jp/news/1339.html"
+      ]
+    },
+    {
+      "id": "osm:way:98883462",
+      "name": "蔵前神社",
+      "clue": "犬",
+      "reveal_text": "藏前神社の境内に座る白い犬の像。落語『元犬』で、人間になりたいと願う白犬がやって来た神社として登場する。",
+      "references": [
+        "https://t-navi.city.taito.lg.jp/spot/1018",
+        "https://www.city.edogawa.tokyo.jp/e026/sports/bunka/hirai_enzotei/kikakuten/20200801/04_kuramaejinja.html"
+      ]
+    }
+  ]
+}

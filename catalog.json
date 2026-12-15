@@ -3910,12 +3910,13 @@
         "longitude": 139.8041684
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "庭",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:relation:14235095",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "向島側の隅田公園には旧水戸藩邸に由来する池の庭がある。園内の水辺から、背後にそびえる東京スカイツリーも見上げてみよう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "隅田公園",
       "nearest_stations": [
         {
@@ -3970,7 +3971,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -4413,12 +4414,13 @@
         "longitude": 139.6963083
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "鳥",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:relation:19862716",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "広い代々木公園の一角に日本初のバードサンクチュアリ。野鳥が好む実のなる木が植えられている。柵の外からそっと耳をすませてみよう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "代々木公園",
       "nearest_stations": [
         {
@@ -4500,7 +4502,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -4520,12 +4522,13 @@
         "longitude": 139.83684599999998
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "刻",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:relation:3942802",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "亀戸中央公園のA地区では、遊び場の向こうに時計塔が立つ。かつてこの一帯を占めていたのは工場だった。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "亀戸中央公園",
       "nearest_stations": [
         {
@@ -4571,7 +4574,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -5520,12 +5523,13 @@
         "longitude": 139.6933917
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "湧",
       "discoveryScore": 74,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:105746222",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "坂の下の見次公園には、自然の湧き水をたたえる池がある。岸を歩くと、住宅街の中に開けた水面を眺められる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "見次公園",
       "nearest_stations": [
         {
@@ -5572,7 +5576,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:39:27+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -6685,12 +6689,13 @@
         "longitude": 139.73793105
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "幕",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1282822210",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "古川の両岸を結ぶ一の橋公園。水が壁を伝う水幕壁泉など、湧き水を生かした設備が園内に点在する。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "一の橋公園",
       "nearest_stations": [
         {
@@ -6772,7 +6777,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -6793,12 +6798,13 @@
         "longitude": 139.62152655
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "沼",
       "discoveryScore": 74,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:130923279",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "荻窪駅の北にある園内の小さな池。桃園川の源の一つだった旧天沼弁天池をしのび、場所を少し移して再現したもの。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "天沼弁天池公園",
       "nearest_stations": [
         {
@@ -6863,7 +6869,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-10T08:16:29+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -6884,12 +6890,13 @@
         "longitude": 139.84684965
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "浄",
       "discoveryScore": 74,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:134796979",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "中川公園の緑の下には、下水をきれいにする施設がある。処理場の上を公園にして生まれた緑地を歩いてみよう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "中川公園",
       "nearest_stations": [
         {
@@ -6936,7 +6943,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-03T20:09:52+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -6956,12 +6963,13 @@
         "longitude": 139.72820495000002
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "霧",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:135154427",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "しながわ中央公園には「霧の噴水広場」と「山の噴水広場」がある。芝生を挟んで、水を使った二つの広場を探してみよう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "しながわ中央公園",
       "nearest_stations": [
         {
@@ -7007,7 +7015,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -7498,12 +7506,13 @@
         "longitude": 139.7561768
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "濠",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:145408909",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "日比谷見附跡の石垣を足元から見てみよう。江戸城の門を守っていた濠の一部が、今の心字池として残っている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "日比谷公園",
       "nearest_stations": [
         {
@@ -7648,7 +7657,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -7873,12 +7882,13 @@
         "longitude": 139.73967785000002
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "蟹",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1537640345",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "麻布台の新しい公園に、以前の公園の「かにタイル」がレプリカで戻ってきた。園内にはカエルの水飲みもある。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "我善坊横川省三記念公園",
       "nearest_stations": [
         {
@@ -7978,7 +7988,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -8112,12 +8122,13 @@
         "longitude": 139.75133385
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "湿",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:156321296",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "荒川の河川敷に、深さも広さも異なる四つの池が水路でつながっている。中流部の木道から水辺を眺めてみよう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "足立区立新田わくわく水辺広場公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -8143,7 +8154,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -8637,12 +8648,13 @@
         "longitude": 139.8129098
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "錨",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:157812973",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "隅田川の水運を守る水神さま。境内には石の亀や船の錨があり、川を行き交った人たちとのつながりを伝えている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "隅田川神社",
       "nearest_stations": [
         {
@@ -8679,7 +8691,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -9932,12 +9944,13 @@
         "longitude": 139.77704145
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "蜻",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:185258164",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "工場跡が、水辺の草が茂る広い原っぱになった。湿地の縁を歩くと、トンボが集まる草地と水面の境目が見えてくる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "尾久の原公園",
       "nearest_stations": [
         {
@@ -9974,7 +9987,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -10590,12 +10603,13 @@
         "longitude": 139.82251250000002
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "屋",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:219476464",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "小菅水再生センターの屋上に上がると、日本庭園と芝生の広場が広がる。歩いている足元では下水が処理されている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "小菅東スポーツ公園",
       "nearest_stations": [
         {
@@ -10632,7 +10646,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": true,
@@ -10759,12 +10773,13 @@
         "longitude": 139.79279789999998
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "芝",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:22823726",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "晴海運河に面した豊洲公園。芝生の端に立つと、対岸まで視界が開け、水辺を行き交う船が見えることも。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "豊洲公園",
       "nearest_stations": [
         {
@@ -10810,7 +10825,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -11027,12 +11042,13 @@
         "longitude": 139.7107135
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "谷",
       "discoveryScore": 74,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:242000513",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "赤羽の住宅街から谷あいの公園へ。谷から湧く水と湿地を残すため、自然観察を中心とした公園になった。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "赤羽自然観察公園",
       "nearest_stations": [
         {
@@ -11088,7 +11104,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:39:27+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": true,
@@ -11295,12 +11311,13 @@
         "longitude": 139.8625557
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "漕",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:257863847",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "左近川の水面にはカヌーのコースがある。水辺の散歩道から、細長く伸びる練習コースを眺めてみよう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "新左近川親水公園",
       "nearest_stations": [
         {
@@ -11337,7 +11354,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -11555,12 +11572,13 @@
         "longitude": 139.80531953937563
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "筏",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:261331239",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "掘割の脇に立つ、筏を操る職人「川並」の像。木の橋や和船とともに、材木が水路を行き交った木場の面影を伝えている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "木場親水公園",
       "nearest_stations": [
         {
@@ -11615,7 +11633,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -12548,12 +12566,13 @@
         "longitude": 139.72109435
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "筆",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:331512370",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "評論家・徳富蘇峰の居宅だった「山王草堂」の跡。入口の二本のイチョウを過ぎると、池と流れのある庭が広がる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "蘇峰公園",
       "nearest_stations": [
         {
@@ -12590,7 +12609,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -12923,12 +12942,13 @@
         "longitude": 139.62516875
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "縄",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:37193528",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "縄文時代の遺跡に由来する塚山公園。園内には地面を掘り下げて建てた竪穴住居の復元があり、当時の暮らしを思い浮かべられる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "塚山公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -12954,7 +12974,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -13046,12 +13066,13 @@
         "longitude": 139.61820895
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "源",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:38177717",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "妙正寺川の源となる妙正寺池。公園の池で、ここから始まる川の水を眺められる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "妙正寺公園",
       "nearest_stations": [
         {
@@ -13106,7 +13127,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -15883,12 +15904,13 @@
         "longitude": 139.82353885
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "湾",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:562111712",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "新木場駅の近く、岸辺に出ると東京湾の水面が広がる。海側へひらけた園路は、駅前の景色からひと息つける場所。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "新木場公園",
       "nearest_stations": [
         {
@@ -15925,7 +15947,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -18069,12 +18091,13 @@
         "longitude": 139.73607245
       },
       "created_at": "2026-11-12T07:00:41+00:00",
+      "destinationClue": "学",
       "discoveryScore": 78,
       "discovery_reason": "自治体・管理者の施設案内を確認",
       "id": "osm:way:691546714",
-      "interestReason": "旧大学用地の緑と広場を生かした、茗荷谷の散策スポットです。",
+      "interestReason": "教育の森公園は、筑波大学の前身である東京教育大学の跡地。かつて学生が行き交った場所に、今は緑の広場が広がる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-12T07:00:41+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "教育の森公園",
       "nearest_stations": [
         {
@@ -18138,7 +18161,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-12T07:00:41+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -18898,12 +18921,13 @@
         "longitude": 139.7482124
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "地",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:744348814",
-      "interestReason": "街の文化に触れる、編集選定の寺社。",
+      "interestReason": "増上寺の境内の一角には、赤い帽子や風車を添えた小さな地蔵が並ぶ。「千躰子育地蔵尊」と呼ばれている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "増上寺",
       "nearest_stations": [
         {
@@ -18994,7 +19018,7 @@
       "types": [
         "buddhist_temple"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     },
     {
       "admissionRequired": false,
@@ -21267,12 +21291,13 @@
         "longitude": 139.79183319999999
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "犬",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:98883462",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "藏前神社の境内に座る白い犬の像。落語『元犬』で、人間になりたいと願う白犬がやって来た神社として登場する。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:42:23+00:00",
       "name": "蔵前神社",
       "nearest_stations": [
         {
@@ -21345,9 +21370,9 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 224,
+  "revision": 225,
   "schema_version": 1
 }
