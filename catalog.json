@@ -5977,12 +5977,13 @@
         "longitude": 139.7583657
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "像",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:1074523171",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "芝浦の新浜公園で、石のモヤイ像を探してみよう。園が新しくなっても、開園当時から街を見守ってきた像はここに残った。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "新浜公園",
       "nearest_stations": [
         {
@@ -6046,7 +6047,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -6235,12 +6236,13 @@
         "longitude": 139.62289755
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "島",
       "discoveryScore": 74,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1128004532",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "多摩川の河川敷にある兵庫池。水が流れ込む小さな流路の向こうに、国分寺崖線の緑を望める。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "兵庫島公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -6276,7 +6278,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-06T00:57:05+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -8451,12 +8453,13 @@
         "longitude": 139.73579790000002
       },
       "created_at": "2026-11-12T07:00:41+00:00",
+      "destinationClue": "渚",
       "discoveryScore": 78,
       "discovery_reason": "自治体・管理者の施設案内を確認",
       "id": "osm:way:157191106",
-      "interestReason": "高輪の住宅地にある、木々と広場でひと息つける公園です。",
+      "interestReason": "高輪の住宅街にある公園。入口の水遊び場のそばに、夏の水辺に似合うブロンズ像「渚」が立っている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-12T07:00:41+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "高輪公園",
       "nearest_stations": [
         {
@@ -8520,7 +8523,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-12T07:00:41+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": true,
@@ -9487,12 +9490,13 @@
         "longitude": 139.79741769999998
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "句",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:172364202",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "深川公園に、江戸の俳人・斯波園女にちなんだ「園女歌仙桜之碑」がある。町の花見を伝える石碑。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "深川公園",
       "nearest_stations": [
         {
@@ -9556,7 +9560,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -9837,12 +9841,13 @@
         "longitude": 139.65514355
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "隣",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:178773903",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "若林公園の緑の隣に松陰神社の境内がある。歴史を伝える神社と、近所の人が休む公園が並ぶ街角。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "世田谷区立若林公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -9868,7 +9873,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -10909,12 +10914,13 @@
         "longitude": 139.7863162
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "上",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:234076101",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "荒川自然公園は地面から一段上がった散歩道。下水を処理する三河島水再生センターの上に人工地盤を造り、公園にした。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "荒川自然公園",
       "nearest_stations": [
         {
@@ -10960,7 +10966,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -10981,12 +10987,13 @@
         "longitude": 139.71028330000001
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "蹴",
       "discoveryScore": 74,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:242000476",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "赤羽の高台の公園。木々のそばに、一面の人工芝でできたサッカー競技場がある。広場から景色の違いを楽しめる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "北区赤羽スポーツの森公園",
       "nearest_stations": [
         {
@@ -11033,7 +11040,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:39:27+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -11461,12 +11468,13 @@
         "longitude": 139.85806435
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "連",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:258039003",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "街の中にいくつもの広場が連なる総合レクリエーション公園。フラワーガーデンとポニーランドを結ぶ小さなシャトルも走る。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "総合レクリエーション公園",
       "nearest_stations": [
         {
@@ -11503,7 +11511,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -12271,12 +12279,13 @@
         "longitude": 139.6203126
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "美",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:32203169",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "砧公園の東側に世田谷美術館がある。木立になじむように横にのびる、内井昭蔵設計の建物を園路から眺められる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "砧公園",
       "nearest_stations": [],
       "openingHours": "24/7",
@@ -12302,7 +12311,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -12706,12 +12715,13 @@
         "longitude": 139.63157005
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "蒸",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:35575524",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "小さな信号機や横断歩道がある交通公園。奥には本物の蒸気機関車D51が保存されていて、散歩の途中でも外観を見学できる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "杉並区立 杉並児童交通公園",
       "nearest_stations": [
         {
@@ -12748,7 +12758,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -13518,12 +13528,13 @@
         "longitude": 139.6256995
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "苗",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:44889465",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "浜田山の住宅街に小さな水田がある。地域の人の提案から生まれ、近所の子どもたちも田植えや収穫に参加してきた田んぼ。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "柏の宮公園",
       "nearest_stations": [],
       "openingHours": "24/7",
@@ -13549,7 +13560,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -13747,12 +13758,13 @@
         "longitude": 139.79525255
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "牡",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:449396130",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "牡丹町公園は古石場川親水公園へつながる街角の広場。近くの水沿いには、町名と同じボタンを植えた散歩道が延びる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "牡丹町公園",
       "nearest_stations": [
         {
@@ -13816,7 +13828,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -13836,12 +13848,13 @@
         "longitude": 139.7891146
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "着",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:449568976",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "隅田川沿いの越中島公園には、水上バスが使う船着場がある。岸に沿って歩くと、川向こうの佃の街が見える。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "越中島公園",
       "nearest_stations": [
         {
@@ -13914,7 +13927,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -14229,12 +14242,13 @@
         "longitude": 139.63605760000002
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "渠",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:46626379",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "細長い園路は、今は地上から見えなくなった玉川上水の筋をたどる。かつて水を運んだ道を、木立の間から歩いていける。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "玉川上水第三公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -14260,7 +14274,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -14280,12 +14294,13 @@
         "longitude": 139.63781565
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "竈",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:46626498",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "下高井戸おおぞら公園には、災害時にかまどとして使えるベンチがある。普段の休憩場所に、防災の工夫が組み込まれている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "下高井戸おおぞら公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -14311,7 +14326,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -14598,12 +14613,13 @@
         "longitude": 139.86265070000002
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "緑",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:492228028",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "東京理科大学のキャンパスを包む公園。南側の原っぱ広場には、芝生を縁取る木立と小さな池や流れがある。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "にいじゅくみらい公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -14629,7 +14645,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -16078,12 +16094,13 @@
         "longitude": 139.8599998
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "草",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:579799979",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "宇喜田公園のハーブ園は、地域のボランティアが世話を続けている。葉の形や香りの違いを、散歩の途中で見比べられる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "都立宇喜田公園",
       "nearest_stations": [
         {
@@ -16129,7 +16146,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -16508,12 +16525,13 @@
         "longitude": 139.83104609999998
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "菖",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:61134970",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "しょうぶ田の間に木道が通っている。初夏には色や模様の違うハナショウブを、水辺のすぐ近くから見比べられる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "しょうぶ沼公園",
       "nearest_stations": [
         {
@@ -16550,7 +16568,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -17280,12 +17298,13 @@
         "longitude": 139.83893475
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "直",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:654165797",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "新木場の海沿いを細長くのびる緑道。東京湾側へ視線を向けながら、木立の間の道を若洲方面へ歩ける。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "新木場緑道公園",
       "nearest_stations": [
         {
@@ -17322,7 +17341,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -18364,12 +18383,13 @@
         "longitude": 139.7498101
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "潟",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:694543116",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "大井ふ頭の水辺に「はぜつき磯」と呼ばれる場所がある。潮の高さで見える景色が変わる、運河沿いの磯や干潟。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "大井ふ頭中央海浜公園なぎさの森",
       "nearest_stations": [],
       "openingHours": null,
@@ -18395,7 +18415,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -18415,12 +18435,13 @@
         "longitude": 139.75268165
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "桜",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:694543118",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "競技施設が並ぶスポーツの森には、散歩や休憩に使える「さくら広場」がある。春になると競技場のそばに桜が咲く。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "大井ふ頭中央海浜公園 スポーツの森",
       "nearest_stations": [],
       "openingHours": null,
@@ -18446,7 +18467,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -19142,12 +19163,13 @@
         "longitude": 139.7502668
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "測",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:745301120",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "芝公園に、全国を測量した伊能忠敬をたたえる碑がある。近くの高輪大木戸は、その測量の基点の一つだった。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "芝公園",
       "nearest_stations": [
         {
@@ -19238,7 +19260,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -19322,12 +19344,13 @@
         "longitude": 139.8334757
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "風",
       "discoveryScore": 74,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:776885969",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "夢の島の緑道は、木立の多い西側と海に沿う東側で趣が変わる。水側へ出ると、散歩道に潮風が届く。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "夢の島緑道公園",
       "nearest_stations": [
         {
@@ -19374,7 +19397,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-12T10:06:13+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -19743,12 +19766,13 @@
         "longitude": 139.814213
       },
       "created_at": "2026-11-08T08:46:12+00:00",
+      "destinationClue": "遊",
       "discoveryScore": 78,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:845220285",
-      "interestReason": "管理者の案内で一般利用を確認した散策スポットです。",
+      "interestReason": "辰巳の森海浜公園では、パターゴルフやディスクゴルフなど、道具やルールの違うニュースポーツのコースが近くに並ぶ。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "辰巳の森海浜公園",
       "nearest_stations": [
         {
@@ -19785,7 +19809,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -20685,12 +20709,13 @@
         "longitude": 139.64095105
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "翡",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:94341946",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "善福寺川沿いの和田堀池には、水鳥が身を隠せる中島の茂みがある。運がよければ、カワセミが水面近くを飛ぶ青い姿が見える。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T08:46:12+00:00",
+      "last_verified_at": "2026-12-15T14:49:31+00:00",
       "name": "都立 和田堀公園",
       "nearest_stations": [
         {
@@ -20727,7 +20752,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T08:46:12+00:00"
+      "updated_at": "2026-12-15T14:49:31+00:00"
     },
     {
       "admissionRequired": false,
@@ -21398,6 +21423,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 226,
+  "revision": 227,
   "schema_version": 1
 }
