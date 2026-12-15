@@ -1,0 +1,259 @@
+{
+  "checked_on": "2026-12-15",
+  "title": "商店街と街角の小さな発見",
+  "base_revision": 227,
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "places": [
+    {
+      "id": "osm:node:10292509310",
+      "name": "嫦娥",
+      "clue": "月",
+      "reveal_text": "南青山の中華料理店「嫦娥」は、月に住むという中国神話の仙女が店名の由来。野菜のピューレで緑に仕立てた麻婆豆腐がある。",
+      "references": [
+        "https://joga.tokyo/"
+      ]
+    },
+    {
+      "id": "osm:node:11299688070",
+      "name": "ダージリンスパイス",
+      "clue": "香",
+      "reveal_text": "潮見駅近くのカレー店。一皿で二種類を選べるカレーなら、香りの違うスパイスをひと口ずつ食べ比べられる。",
+      "references": [
+        "https://www.darjeeling-spice.com/"
+      ]
+    },
+    {
+      "id": "osm:node:1138633153",
+      "name": "どぜう",
+      "clue": "泥",
+      "reveal_text": "かっぱ橋本通りのどぜう飯田屋。鉄鍋で煮たどじょうを、刻みねぎと一緒に味わう浅草の老舗。水曜定休。",
+      "references": [
+        "https://dozeu-iidaya.com/",
+        "https://asakusa.gr.jp/jp/?p=482"
+      ]
+    },
+    {
+      "id": "osm:node:2558053466",
+      "name": "⚪︎△◻︎大拙考",
+      "clue": "形",
+      "reveal_text": "赤羽の商店街に並ぶ丸、三角、四角。鈴木大拙の禅に着想を得て、登坂秀雄が造った彫刻「○△□大拙考」。",
+      "references": [
+        "https://publisann.com/%E3%80%8C%E2%97%8B%E2%96%B3%E2%96%A1%E5%A4%A7%E6%8B%99%E8%80%83%E3%80%8D%E7%99%BB%E5%9D%82%E7%A7%80%E9%9B%84/",
+        "https://akabane-shinbun.com/archives/179818"
+      ]
+    },
+    {
+      "id": "osm:node:4249869679",
+      "name": "ちゃんこ魁",
+      "clue": "鍋",
+      "reveal_text": "住吉の「相撲ばる 魁ちゃん」。元力士が営む店で、相撲部屋ゆかりのちゃんこ鍋を味わえる。",
+      "references": [
+        "https://sumobarkaichan.com/",
+        "https://www.enjoytokyo.jp/spot/l_20013064/"
+      ]
+    },
+    {
+      "id": "osm:node:4367242090",
+      "name": "五十稲荷神社",
+      "clue": "鉢",
+      "reveal_text": "神田小川町の五十稲荷神社。社殿の脇に、火災で割れた古い石の手水鉢が残されている。",
+      "references": [
+        "https://visit-chiyoda.tokyo/app/spot/detail/273",
+        "https://jitsuha.com/spots/js-0010/"
+      ]
+    },
+    {
+      "id": "osm:node:440069983",
+      "name": "白山神社",
+      "clue": "幡",
+      "reveal_text": "成田東の白山神社は、かつて成宗村の白幡と呼ばれた一帯の鎮守。今も住宅街に、小さな鳥居と社殿が立つ。",
+      "references": [
+        "https://tesshow.jp/suginami/shrine_naritae_hakusan.html",
+        "https://www.suginamigaku.org/photo-his/names_of_place.pdf"
+      ]
+    },
+    {
+      "id": "osm:node:4969266321",
+      "name": "熊野神社",
+      "clue": "熊",
+      "reveal_text": "板橋の熊野町熊野神社。境内には「なで熊」など、名前にちなんだ熊の姿があちこちに隠れている。",
+      "references": [
+        "https://www.kumakumajinja.or.jp/?page_id=1571",
+        "https://urbanlife.tokyo/post/124096/"
+      ]
+    },
+    {
+      "id": "osm:node:5965687085",
+      "name": "あかぎ",
+      "clue": "栗",
+      "reveal_text": "田柄の和菓子店で、季節の菓子を見てみよう。「練馬のくり丸」は、区内で採れた栗を使う期間限定のお菓子。",
+      "references": [
+        "https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/shokuiku/shokuikuouenten/akagi.html"
+      ]
+    },
+    {
+      "id": "osm:way:162243162",
+      "name": "城北公園",
+      "clue": "鉄",
+      "reveal_text": "蓮根の城北交通公園に、蒸気機関車D51が保存されている。車輪の大きさを近くで見てから、となりの小型機関車とも比べてみよう。",
+      "references": [
+        "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/kotsu/1006631.html"
+      ]
+    },
+    {
+      "id": "osm:way:166180328",
+      "name": "竹町公園",
+      "clue": "段",
+      "reveal_text": "御徒町の東にある竹町公園。広場から一段上がると遊具のある小さな場所があり、通りからは見え方が変わる。",
+      "references": [
+        "https://www.city.taito.lg.jp/kurashi/kyodo/tyoukai/11tiku/taketyou/index.html",
+        "https://parknavi.jp/taito/672.html"
+      ]
+    },
+    {
+      "id": "osm:way:257727646",
+      "name": "牛込弁天公園",
+      "clue": "旋",
+      "reveal_text": "ケヤキの木陰にある牛込弁天公園。複合遊具のすべり台が、出口に向かってくるっと回る。",
+      "references": [
+        "https://www.city.shinjuku.lg.jp/seikatsu/midori01_002050.html"
+      ]
+    },
+    {
+      "id": "osm:way:365814434",
+      "name": "亀堀公園",
+      "clue": "堀",
+      "reveal_text": "深川の住宅街に沿う細長い亀堀公園。その形に、この辺りを通っていた掘割の面影が残る。",
+      "references": [
+        "https://www.city.koto.lg.jp/470601/shisetsuannai/kokyo/koen/kuritsukoen/16372.html",
+        "https://kotolink.net/hub/parks/kamebori/"
+      ]
+    },
+    {
+      "id": "osm:way:396664384",
+      "name": "みなとが丘ふ頭公園",
+      "clue": "荷",
+      "reveal_text": "雑木林の小高い丘を上ると、大井ふ頭のコンテナが見渡せる。園路の緑から、働く港の景色へ切り替わる場所。",
+      "references": [
+        "https://tokyo-south-seaside-parks.com/other-parks/",
+        "https://www.tokyo-park.or.jp/park/minatogaoka-futo/index.html"
+      ]
+    },
+    {
+      "id": "osm:way:449077934",
+      "name": "中の島公園",
+      "clue": "橋",
+      "reveal_text": "相生橋から階段で降りると、川の中の小さな公園に着く。橋の上とは違う低い目線で、水面と橋げたを見上げられる。",
+      "references": [
+        "https://www.city.koto.lg.jp/470600/2025test.html",
+        "https://tokyowalking.com/osampo/capital-area/pg1372106.html"
+      ]
+    },
+    {
+      "id": "osm:way:449147844",
+      "name": "いたり家",
+      "clue": "麺",
+      "reveal_text": "門前仲町の「いたり家」。タラコとのりのパスタや渡りガニのトマトクリームなど、麺に絡める味を選ぶのも楽しい。",
+      "references": [
+        "https://italiya.co.jp/monzen/"
+      ]
+    },
+    {
+      "id": "osm:way:474293571",
+      "name": "食滋楽",
+      "clue": "尾",
+      "reveal_text": "根津の鯨料理店。店名の「くじら」のとおり、尾の肉など、部位ごとの味をコースで楽しむ。完全予約制で一日一組。",
+      "references": [
+        "https://kudira.jp/",
+        "https://kudira.jp/free/reserve"
+      ],
+      "opening_hours": null,
+      "hours_note": "公式案内で完全予約制・一日一組。公開の来店可能時刻として扱わない。"
+    },
+    {
+      "id": "osm:way:528397003",
+      "name": "板五米店",
+      "clue": "結",
+      "reveal_text": "旧中山道沿いの米穀店を改装したおむすび屋。板橋宿の古い店構えを眺めながら、今日の一個を選べる。月曜定休。",
+      "references": [
+        "https://itagokometen.localinfo.jp/",
+        "https://itagokometen.localinfo.jp/pages/3451615/page_201912171341"
+      ]
+    },
+    {
+      "id": "osm:way:558519504",
+      "name": "こうなん星の公園",
+      "clue": "空",
+      "reveal_text": "品川駅の港南口を出ると、高い建物の間に空が抜ける広場がある。こうなん星の公園は、駅前で少し立ち止まれる小さな空間。",
+      "references": [
+        "https://www.city.minato.tokyo.jp/shisetsu/koen/konan/07.html"
+      ]
+    },
+    {
+      "id": "osm:way:62212950",
+      "name": "赤塚公園",
+      "clue": "泉",
+      "reveal_text": "高島平側の中央地区には、広い園路に面した噴水池がある。夏は水遊びに使われる、赤塚公園の街側の広場。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/akatsuka/facility/",
+        "https://www.tokyo-park.or.jp/park/akatsuka/index.html"
+      ]
+    },
+    {
+      "id": "osm:way:693992374",
+      "name": "二之江神社",
+      "clue": "欅",
+      "reveal_text": "二之江神社の境内に、大人が何人も手を広げないと囲めないケヤキが立つ。樹齢五百年以上と伝わる、江戸川区の登録文化財。",
+      "references": [
+        "https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/toroku/shokubutsu016.html"
+      ]
+    },
+    {
+      "id": "osm:way:700645303",
+      "name": "平和島公園",
+      "clue": "鐘",
+      "reveal_text": "平和島公園の水景広場にはカリヨンがある。午前十時、正午、午後三時には、広場に鐘の音色が流れる。",
+      "references": [
+        "https://www.city.ota.tokyo.jp/shisetsu/park/heiwajima.html"
+      ]
+    },
+    {
+      "id": "osm:way:741784663",
+      "name": "芝浦公園",
+      "clue": "雲",
+      "reveal_text": "芝浦公園の広場に、地面から白い雲がふくらんだようなクッション遊具がある。ビルの合間で子どもたちが跳ねて遊ぶ場所。",
+      "references": [
+        "https://shibaurachuopark.com/shibaura-park"
+      ]
+    },
+    {
+      "id": "osm:way:845051283",
+      "name": "豊住公園",
+      "clue": "籠",
+      "reveal_text": "東陽の豊住公園には、屋外のバスケットコートがある。園路の先に、空に向いて立つゴールが見えてくる。",
+      "references": [
+        "https://www.city.koto.lg.jp/470700/park_basketball.html",
+        "https://www.city.koto.lg.jp/011501/kuse/koho/kuho/r08/text/010102_3.html"
+      ]
+    },
+    {
+      "id": "osm:way:87158677",
+      "name": "馬橋公園",
+      "clue": "気",
+      "reveal_text": "馬橋公園は、かつて気象研究所があった場所。今は広場のある公園として、近所の憩いと災害時の避難の両方を支えている。",
+      "references": [
+        "https://www.city.suginami.tokyo.jp/documents/1862/kishoken_pamphlet_2025.pdf",
+        "https://www.city.suginami.tokyo.jp/documents/4884/190607toshi-2.pdf"
+      ]
+    },
+    {
+      "id": "osm:way:92028790",
+      "name": "夏の雲公園",
+      "clue": "丸",
+      "reveal_text": "光が丘の夏の雲公園に、丸太でできた「わんぱく広場」がある。丸太の並びを横目に、芝生へ回ってみよう。",
+      "references": [
+        "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/natunokumo.html"
+      ]
+    }
+  ]
+}
