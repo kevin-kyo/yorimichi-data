@@ -1,0 +1,206 @@
+{
+  "checked_on": "2026-12-15",
+  "title": "街を歩いて見つける形",
+  "base_revision": 222,
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "places": [
+    {
+      "id": "osm:node:11126578698",
+      "name": "麺屋たいせい",
+      "clue": "鶏",
+      "reveal_text": "中野坂上の家系ラーメン。店主が「鶏と醤油で喰わせる」と掲げる一杯は、まずスープをひと口。",
+      "references": [
+        "https://menya-taisei.studio.site/taisei-nakanosakaue-",
+        "https://menya-taisei.studio.site/company"
+      ]
+    },
+    {
+      "id": "osm:way:185586336",
+      "name": "千住神社",
+      "clue": "塚",
+      "reveal_text": "境内に小さな富士山がある。千住富士と呼ばれる富士塚で、普段はふもとから眺められる。",
+      "references": [
+        "https://www.senjujinja926.com/%E5%8D%83%E4%BD%8F%E7%A5%9E%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+        "https://www.city.adachi.tokyo.jp/documents/33477/akihasenjugaomosiroi2026.pdf"
+      ]
+    },
+    {
+      "id": "osm:way:217544141",
+      "name": "葛西神社",
+      "clue": "囃",
+      "reveal_text": "金町の葛西神社は、江戸の祭りに広まった葛西囃子の発祥地と伝わる。境内には神社の由緒を伝える石碑が立つ。",
+      "references": [
+        "https://www.kasaijinja.jp/about/band.html",
+        "https://www.kasaijinja.jp/guide/index.html"
+      ]
+    },
+    {
+      "id": "osm:way:449791216",
+      "name": "乃木神社",
+      "clue": "師",
+      "reveal_text": "境内の小さな正松神社には、乃木希典が敬った玉木文之進と吉田松陰が祀られている。乃木の学びのルーツをたどれる場所。",
+      "references": [
+        "https://www.city.minato.tokyo.jp/documents/5645/akasaka45.pdf",
+        "https://www.gotokyo.org/jp/spot/1694/index.html"
+      ],
+      "opening_hours": "Mo-Su 06:00-17:00",
+      "hours_note": "港区とGO TOKYOが案内する通常参拝時間。年末年始などの特別時間は公式告知をご確認ください。"
+    },
+    {
+      "id": "osm:way:680908887",
+      "name": "大宮八幡宮",
+      "clue": "対",
+      "reveal_text": "神門の左右を見上げると、一対の大きなイチョウ。雄と雌の木が門を挟むように立つ「夫婦銀杏」。",
+      "references": [
+        "https://www.ohmiya-hachimangu.or.jp/hachimangu"
+      ]
+    },
+    {
+      "id": "osm:way:92037459",
+      "name": "浅草神社",
+      "clue": "寄",
+      "reveal_text": "境内の「夫婦狛犬」は、向かい合わずに肩を寄せ合うように並んでいる。江戸初期に作られた珍しい二体。",
+      "references": [
+        "https://asakusajinja.jp/asakusajinja/about/"
+      ]
+    },
+    {
+      "id": "osm:way:155164275",
+      "name": "都立夢の島公園",
+      "clue": "帆",
+      "reveal_text": "風に揺れるユーカリが茂る海辺の公園。園路から隣のマリーナに目を向けると、係留されたヨットのマストが並ぶ。",
+      "references": [
+        "https://www.yumenoshima.jp/park/",
+        "https://www.yumenoshima.jp/"
+      ]
+    },
+    {
+      "id": "osm:way:162931821",
+      "name": "しながわ区民公園",
+      "clue": "塩",
+      "reveal_text": "公園の中に「勝島の海」と呼ばれる水辺がある。海水を引き入れた人工の湖で、岸を歩くだけでも海のそばに来た気分になる。",
+      "references": [
+        "https://www.city.shinagawa.tokyo.jp/shisetsu/chiikishisetsu/1008264/1008265.html"
+      ]
+    },
+    {
+      "id": "osm:way:191020434",
+      "name": "碑文谷公園",
+      "clue": "田",
+      "reveal_text": "散歩道から公園の真ん中の弁天池を眺めてみよう。この池は昔、碑文谷村の田んぼをうるおすため池だった。",
+      "references": [
+        "https://www.city.meguro.tokyo.jp/douro/shisetsu/sports/himonya.html",
+        "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/chuohimonya.html"
+      ]
+    },
+    {
+      "id": "osm:way:32305435",
+      "name": "光が丘公園",
+      "clue": "継",
+      "reveal_text": "売店と観賞池の間にイチョウ並木が続く。公園ができる前、この地にあったグラントハイツの木を植え継いだもの。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/hikarigaoka/"
+      ]
+    },
+    {
+      "id": "osm:way:430895852",
+      "name": "江戸川公園",
+      "clue": "旧",
+      "reveal_text": "この公園の脇を流れるのは神田川。かつてこの区間を流れる川は江戸川と呼ばれ、夜桜見物の船も出たという。",
+      "references": [
+        "https://www.city.bunkyo.lg.jp/b036/p004885.html"
+      ]
+    },
+    {
+      "id": "osm:way:454867861",
+      "name": "東京臨海広域防災公園",
+      "clue": "着",
+      "reveal_text": "園路から見える開けた一角は、大型ヘリも降りられる臨時ヘリポート。災害時に救援の人員や物資を運ぶための場所。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/tokyo-rinkai-koikibosai/facility/",
+        "https://www.tokyorinkai-koen.jp/qaa/"
+      ]
+    },
+    {
+      "id": "osm:way:591143042",
+      "name": "東品川海上公園",
+      "clue": "鯨",
+      "reveal_text": "運河沿いの芝生に、白と水色のクジラがいる。近づくと、大きな体がすべり台になっている。",
+      "references": [
+        "https://www.city.shinagawa.tokyo.jp/shisetsu/chiikishisetsu/1008264/1008271.html",
+        "https://shinagawapark-nts.com/higashikaijyo.html"
+      ]
+    },
+    {
+      "id": "osm:way:617760496",
+      "name": "若洲海浜公園",
+      "clue": "翼",
+      "reveal_text": "海沿いの園路から東京ゲートブリッジを眺めてみよう。左右からせり出す鉄骨の輪郭が、海の上で翼を広げたように見える。",
+      "references": [
+        "https://www.tptc.co.jp/park/03_07",
+        "https://www.kouwan.metro.tokyo.lg.jp/kanko/park/wakasu"
+      ]
+    },
+    {
+      "id": "osm:way:62284147",
+      "name": "江古田の森公園",
+      "clue": "梢",
+      "reveal_text": "樹林広場の小道では、見上げるほど高い木々が東屋を囲む。この緑に恵まれた一帯には、かつて療養所が置かれていた。",
+      "references": [
+        "https://www.city.tokyo-nakano.lg.jp/kanko/machiaruki/ekodanomori.html"
+      ],
+      "opening_hours": "Mo-Su 06:00-23:00",
+      "hours_note": "中野区公式の公園開園時間。"
+    },
+    {
+      "id": "osm:way:624081603",
+      "name": "北の丸公園",
+      "clue": "枡",
+      "reveal_text": "九段下側の田安門は、二つの門の向きをずらし、その間を石垣で囲んだ枡形。門を抜けるときに道が折れ曲がる。",
+      "references": [
+        "https://visit-chiyoda.tokyo/app/spot/detail/13",
+        "https://www.env.go.jp/garden/kokyogaien/2_guide/kitanomarukoen_00001.html"
+      ],
+      "opening_hours": "24/7",
+      "hours_note": "環境省の利用案内は常時開放。夜間は園内の照明が消灯する時間帯あり。"
+    },
+    {
+      "id": "osm:way:71650320",
+      "name": "大島小松川公園",
+      "clue": "閘",
+      "reveal_text": "風の広場に残る旧小松川閘門。水位の違う川の間で船を通すための水門だった。",
+      "references": [
+        "https://tokyo-eastpark.com/parksearch/ohjima"
+      ]
+    },
+    {
+      "id": "osm:way:845220284",
+      "name": "辰巳の森緑道公園",
+      "clue": "蛸",
+      "reveal_text": "長い緑道の遊び場に、足を広げた大きなタコがいる。近づくと、その足がすべり台になっている。",
+      "references": [
+        "https://www.tptc.co.jp/park/03_02"
+      ]
+    },
+    {
+      "id": "osm:way:85701277",
+      "name": "有栖川宮記念公園",
+      "clue": "渓",
+      "reveal_text": "広尾側の入口から池へ。庭の高低差を生かし、小さな渓流や滝が木立の間を流れ、池に注ぐように造られている。",
+      "references": [
+        "https://minato-park.jp/azabu/parks/arisugawa/",
+        "https://www.city.minato.tokyo.jp/ryokukasuishin/tayousei/spot/spot.html"
+      ]
+    },
+    {
+      "id": "osm:way:91387333",
+      "name": "玉川野毛町公園",
+      "clue": "貝",
+      "reveal_text": "園内の野毛大塚古墳は、上から見ると帆立貝に似た形。丸い盛り土のそばに回り、そのふくらみを見上げてみよう。",
+      "references": [
+        "https://www.city.setagaya.lg.jp/02059/3468.html",
+        "https://nogemachi-parklab.com/kohun-no-area/"
+      ]
+    }
+  ]
+}
