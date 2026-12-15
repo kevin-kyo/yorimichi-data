@@ -1,0 +1,253 @@
+{
+  "checked_on": "2026-12-15",
+  "title": "庭園と街のしるし",
+  "base_revision": 225,
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "places": [
+    {
+      "id": "osm:node:2496164448",
+      "name": "等々力不動尊",
+      "clue": "移",
+      "reveal_text": "等々力不動尊の山門は、かつて満願寺にあった門を移したもの。渓谷を見下ろす境内へ入る前に、門の木組みを見上げてみよう。",
+      "references": [
+        "https://www.manganji.or.jp/fudouson/"
+      ]
+    },
+    {
+      "id": "osm:node:3673808235",
+      "name": "TOKYOワードマークモニュメント",
+      "clue": "字",
+      "reveal_text": "東京テレポート駅前で、街の名「TOKYO」が大きな立体文字になって並ぶ。少し離れると、五つの文字が揃って見えてくる。",
+      "references": [
+        "https://www.tptc.co.jp/park/01_04/point",
+        "https://www.ans-art.co.jp/casestudy/ansreport-056"
+      ]
+    },
+    {
+      "id": "osm:node:4438541989",
+      "name": "白山神社",
+      "clue": "紫",
+      "reveal_text": "文京区の白山神社では、境内と隣の白山公園にアジサイが植えられている。初夏には参道の脇を彩る花の色が、株ごとに違う。",
+      "references": [
+        "https://www.city.bunkyo.lg.jp/b014/p003824.html",
+        "https://www.city.bunkyo.lg.jp/b014/p003948.html"
+      ]
+    },
+    {
+      "id": "osm:node:7572757985",
+      "name": "肉汁らーめん 公",
+      "clue": "豚",
+      "reveal_text": "新馬場近くのラーメン店。名物の「中豚一本」は、一杯にチャーシューを丸ごと一本使う。",
+      "references": [
+        "https://shinagawa-kanko.or.jp/spot/nikujirura-men-kimi/"
+      ]
+    },
+    {
+      "id": "osm:relation:5415394",
+      "name": "皇居東御苑",
+      "clue": "天",
+      "reveal_text": "本丸の北側に江戸城の天守台が残る。天守を失ったあとも、巨大な石を積み上げた土台がかつての高さを想像させる。",
+      "references": [
+        "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
+      ]
+    },
+    {
+      "id": "osm:way:100013319",
+      "name": "大田黒公園",
+      "clue": "鍵",
+      "reveal_text": "音楽評論家・大田黒元雄の邸宅跡。イチョウ並木の奥にある洋館には、愛用したピアノが残る。",
+      "references": [
+        "https://ogikubo3gardens.jp/ootaguro/"
+      ]
+    },
+    {
+      "id": "osm:way:1198307730",
+      "name": "御霊神社",
+      "clue": "彫",
+      "reveal_text": "中井の鎮守、御霊神社。奥の本殿は区指定文化財で、建物に施された彫刻に江戸時代の仕事が残る。",
+      "references": [
+        "https://www.kanko-shinjuku.jp/spot/-/article_493.html",
+        "https://www.city.shinjuku.lg.jp/content/000188667.pdf"
+      ]
+    },
+    {
+      "id": "osm:way:1252967400",
+      "name": "北野神社",
+      "clue": "撫",
+      "reveal_text": "社殿脇に、牛の姿に似た「撫で岩」がある。源頼朝がここで腰を掛けたという伝承が残る。",
+      "references": [
+        "https://b-kanko.jp/spot/242"
+      ]
+    },
+    {
+      "id": "osm:way:15772074",
+      "name": "新宿御苑",
+      "clue": "温",
+      "reveal_text": "新宿御苑の大温室は、ガラス越しに見える緑が目印。開館中は、熱帯や亜熱帯の植物が育つ温室の中も見られる。",
+      "references": [
+        "https://policies.env.go.jp/national-garden/shinjukugyoen/highlights/greenhouse/"
+      ],
+      "admission_required": true
+    },
+    {
+      "id": "osm:way:171048592",
+      "name": "等々力渓谷公園",
+      "clue": "層",
+      "reveal_text": "谷沢川沿いへ降りると、地表の街並みから渓谷へ。谷の斜面に露出した地層が、水に削られてきた地形を見せている。",
+      "references": [
+        "https://www.city.setagaya.lg.jp/02075/9082.html",
+        "https://www.city.setagaya.lg.jp/02059/3482.html"
+      ]
+    },
+    {
+      "id": "osm:way:20028327",
+      "name": "小石川後楽園",
+      "clue": "円",
+      "reveal_text": "小石川後楽園の円月橋は半円形の石橋。水面が静かなときは、映った弧と橋が合わさって丸い月のように見える。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/koishikawakorakuen/index.html"
+      ],
+      "opening_hours": "Mo-Su 09:00-17:00; Dec 29-Jan 01 off",
+      "hours_note": "公園協会の庭園開園時間。午前9時から午後5時まで。最終入園16:30。",
+      "admission_required": true
+    },
+    {
+      "id": "osm:way:22562412",
+      "name": "清澄庭園",
+      "clue": "磯",
+      "reveal_text": "清澄庭園では池の水際に飛び石が続く。全国から集めた石を配した「磯渡り」で、岸の景色を水面近くから楽しめる。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/kiyosumi/"
+      ],
+      "admission_required": true
+    },
+    {
+      "id": "osm:way:249498496",
+      "name": "六義園",
+      "clue": "峠",
+      "reveal_text": "池を取り囲む園路の奥に、小高い築山「藤代峠」がある。池と中の島を、上からまとめて見渡せる場所。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/rikugien/index.html"
+      ],
+      "admission_required": true
+    },
+    {
+      "id": "osm:way:310920949",
+      "name": "二子神社",
+      "clue": "誇",
+      "reveal_text": "二子神社に、炎のような白い彫刻が立っている。岡本太郎が母の作家・岡本かの子のために制作した文学碑「誇り」。",
+      "references": [
+        "https://www.city.kawasaki.jp/880/page/0000000072.html"
+      ]
+    },
+    {
+      "id": "osm:way:43837106",
+      "name": "向島百花園",
+      "clue": "萩",
+      "reveal_text": "園内の棚がつくる「萩のトンネル」。通り抜けると頭上に枝が重なり、秋の見頃には紅紫色の小さな花が垂れる。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/",
+        "https://www.koho.metro.tokyo.lg.jp/2026/09/moyoshi17.html"
+      ],
+      "opening_hours": "Mo-Su 09:00-17:00; Dec 29-Jan 03 off",
+      "hours_note": "公園協会の庭園開園時間。最終入園16:30。",
+      "admission_required": true,
+      "admission_note": "管理者の案内では庭園は有料。隣接する開放公園と区別した。"
+    },
+    {
+      "id": "osm:way:469908925",
+      "name": "明治神宮",
+      "clue": "檜",
+      "reveal_text": "南参道と北参道が出合う場所に、ヒノキで造られた十二メートルの大鳥居が立つ。近くに立つと、柱の太さがよく分かる。",
+      "references": [
+        "https://www.meijijingu.or.jp/faq/?ca=1",
+        "https://www.meijijingu.or.jp/guide/"
+      ]
+    },
+    {
+      "id": "osm:way:53436621",
+      "name": "中央公園",
+      "clue": "白",
+      "reveal_text": "北区中央公園の入口に建つ白い洋館。かつて陸軍造兵廠の本部だった建物が、今は文化センターになっている。",
+      "references": [
+        "https://www.city.kita.lg.jp/parks/list/1009556/1009559.html",
+        "https://with-tokyorekiken.metro.tokyo.lg.jp/tokyo-rekiken/906/"
+      ]
+    },
+    {
+      "id": "osm:way:539768799",
+      "name": "志村熊野神社",
+      "clue": "城",
+      "reveal_text": "志村熊野神社の社殿が立つ高台は、戦国時代の志村城跡とされる。境内の碑が、昔ここに城があったことを伝える。",
+      "references": [
+        "https://shiroyamakumano-jinja.jp/",
+        "https://itabashi-kanko.jp/see/detail?id=216"
+      ]
+    },
+    {
+      "id": "osm:way:54147513",
+      "name": "新小岩公園",
+      "clue": "原",
+      "reveal_text": "新小岩駅に近い一方で、園内には視界の開けた芝生広場がある。街を歩いてきたら、広場の縁で空を見上げてみよう。",
+      "references": [
+        "https://www2.city.katsushika.lg.jp/institution/1000096/1006898.html"
+      ]
+    },
+    {
+      "id": "osm:way:56019109",
+      "name": "四季の香公園",
+      "clue": "香",
+      "reveal_text": "四季の香公園の一角にバラ園があり、向かい側にはハーブ園がある。季節ごとに、葉や花の香りが近くを歩く人に届く。",
+      "references": [
+        "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/park/shikinokaori/midokoro-siki.html"
+      ]
+    },
+    {
+      "id": "osm:way:56019118",
+      "name": "秋の陽公園",
+      "clue": "稲",
+      "reveal_text": "光が丘の住宅街に残る、長屋門のある田んぼとため池。かつて一帯に広がっていた水田の景色を再現している。",
+      "references": [
+        "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/akinohi.html"
+      ]
+    },
+    {
+      "id": "osm:way:669621505",
+      "name": "碑文谷八幡宮",
+      "clue": "参",
+      "reveal_text": "碑文谷八幡宮の長い参道を歩いてみよう。住宅街から鳥居をくぐると、木々の続く道が境内へと導いてくれる。",
+      "references": [
+        "https://meguro-kanko.com/spot/detail.php?no=38",
+        "https://www.gotokyo.org/book/wp-content/uploads/2026/04/AO2_2604_meguro_Tourism_Encyclopedia_low_JP.pdf"
+      ]
+    },
+    {
+      "id": "osm:way:700644710",
+      "name": "平和の森公園",
+      "clue": "和",
+      "reveal_text": "広場の「愛し子」の像は、大田区が平和都市を宣言した記念に建てられた、公園のシンボル。",
+      "references": [
+        "https://www.city.ota.tokyo.jp/shisetsu/park/heiwanomori.html"
+      ]
+    },
+    {
+      "id": "osm:way:764486215",
+      "name": "飯塚冨士神社",
+      "clue": "冨",
+      "reveal_text": "社殿裏に、富士山に見立てた「飯塚冨士」がある。登拝はできないが、ふもとから昔の石段や灯籠が見える。",
+      "references": [
+        "https://iizuka-fuji.or.jp/history.html"
+      ]
+    },
+    {
+      "id": "osm:way:7836744",
+      "name": "浜離宮恩賜庭園",
+      "clue": "潮",
+      "reveal_text": "浜離宮の大きな池には、東京湾の海水が入る。水門で潮の出入りを調節する、江戸時代から続く庭園の仕掛け。",
+      "references": [
+        "https://www.tokyo-park.or.jp/park/hama-rikyu/"
+      ],
+      "admission_required": true
+    }
+  ]
+}

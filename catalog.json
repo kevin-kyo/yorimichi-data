@@ -1832,12 +1832,13 @@
         "longitude": 139.6468891
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "移",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:node:2496164448",
-      "interestReason": "街の文化に触れる、編集選定の寺社。",
+      "interestReason": "等々力不動尊の山門は、かつて満願寺にあった門を移したもの。渓谷を見下ろす境内へ入る前に、門の木組みを見上げてみよう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "等々力不動尊",
       "nearest_stations": [],
       "openingHours": null,
@@ -1863,7 +1864,7 @@
       "types": [
         "buddhist_temple"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -2035,12 +2036,13 @@
         "longitude": 139.7800051
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "字",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:3673808235",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "東京テレポート駅前で、街の名「TOKYO」が大きな立体文字になって並ぶ。少し離れると、五つの文字が揃って見えてくる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "TOKYOワードマークモニュメント",
       "nearest_stations": [],
       "openingHours": "09:00-23:00",
@@ -2066,7 +2068,7 @@
       "types": [
         "public_art"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -2398,12 +2400,13 @@
         "longitude": 139.7505773
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "紫",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:4438541989",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "文京区の白山神社では、境内と隣の白山公園にアジサイが植えられている。初夏には参道の脇を彩る花の色が、株ごとに違う。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "白山神社",
       "nearest_stations": [
         {
@@ -2476,7 +2479,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -3472,12 +3475,13 @@
         "longitude": 139.7449019
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "豚",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:7572757985",
-      "interestReason": "街歩きの途中で立ち寄れる飲食店です。訪問前に営業情報をご確認ください。",
+      "interestReason": "新馬場近くのラーメン店。名物の「中豚一本」は、一杯にチャーシューを丸ごと一本使う。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "肉汁らーめん 公",
       "nearest_stations": [
         {
@@ -3514,7 +3518,7 @@
       "types": [
         "restaurant"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -4693,12 +4697,13 @@
         "longitude": 139.7571878
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "天",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:relation:5415394",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "本丸の北側に江戸城の天守台が残る。天守を失ったあとも、巨大な石を積み上げた土台がかつての高さを想像させる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "皇居東御苑",
       "nearest_stations": [
         {
@@ -4825,7 +4830,7 @@
       "types": [
         "garden"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -4845,12 +4850,13 @@
         "longitude": 139.6247018
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "鍵",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:100013319",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "音楽評論家・大田黒元雄の邸宅跡。イチョウ並木の奥にある洋館には、愛用したピアノが残る。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "大田黒公園",
       "nearest_stations": [
         {
@@ -4905,7 +4911,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -6413,12 +6419,13 @@
         "longitude": 139.67999325
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "彫",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1198307730",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "中井の鎮守、御霊神社。奥の本殿は区指定文化財で、建物に施された彫刻に江戸時代の仕事が残る。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "御霊神社",
       "nearest_stations": [
         {
@@ -6473,7 +6480,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -6493,12 +6500,13 @@
         "longitude": 139.74675155
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "撫",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1252967400",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "社殿脇に、牛の姿に似た「撫で岩」がある。源頼朝がここで腰を掛けたという伝承が残る。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "北野神社",
       "nearest_stations": [
         {
@@ -6607,7 +6615,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -8532,12 +8540,13 @@
         "longitude": 139.7098924
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "温",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:15772074",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "新宿御苑の大温室は、ガラス越しに見える緑が目印。開館中は、熱帯や亜熱帯の植物が育つ温室の中も見られる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "新宿御苑",
       "nearest_stations": [
         {
@@ -8628,7 +8637,7 @@
       "types": [
         "garden"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -9374,12 +9383,13 @@
         "longitude": 139.64620335
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "層",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:171048592",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "谷沢川沿いへ降りると、地表の街並みから渓谷へ。谷の斜面に露出した地層が、水に削られてきた地形を見せている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "等々力渓谷公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -9405,7 +9415,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -10230,12 +10240,13 @@
         "longitude": 139.7494608
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "円",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:20028327",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "小石川後楽園の円月橋は半円形の石橋。水面が静かなときは、映った弧と橋が合わさって丸い月のように見える。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "小石川後楽園",
       "nearest_stations": [
         {
@@ -10311,7 +10322,7 @@
           "station_id": "osm:node:4711800705:TokyoMetro.Hanzomon:6189843873"
         }
       ],
-      "openingHours": "Mo-Fr 09:00-17:00; Dec 29-Jan 01 off",
+      "openingHours": "Mo-Su 09:00-17:00; Dec 29-Jan 01 off",
       "railway_lines": [
         "TokyoMetro.Marunouchi",
         "Toei.Oedo",
@@ -10344,7 +10355,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -10666,12 +10677,13 @@
         "longitude": 139.7977156
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "磯",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:22562412",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "清澄庭園では池の水際に飛び石が続く。全国から集めた石を配した「磯渡り」で、岸の景色を水面近くから楽しめる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "清澄庭園",
       "nearest_stations": [
         {
@@ -10753,7 +10765,7 @@
       "types": [
         "garden"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -11124,12 +11136,13 @@
         "longitude": 139.746401
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "峠",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:249498496",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "池を取り囲む園路の奥に、小高い築山「藤代峠」がある。池と中の島を、上からまとめて見渡せる場所。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "六義園",
       "nearest_stations": [
         {
@@ -11184,7 +11197,7 @@
       "types": [
         "garden"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -12196,12 +12209,13 @@
         "longitude": 139.62153654999997
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "誇",
       "discoveryScore": 73,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:310920949",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "二子神社に、炎のような白い彫刻が立っている。岡本太郎が母の作家・岡本かの子のために制作した文学碑「誇り」。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "二子神社",
       "nearest_stations": [],
       "openingHours": null,
@@ -12237,7 +12251,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-06T00:57:05+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -13334,7 +13348,7 @@
       "updated_at": "2026-12-15T13:43:09+00:00"
     },
     {
-      "admissionRequired": false,
+      "admissionRequired": true,
       "area": "T34",
       "attributions": [
         "© OpenStreetMap contributors"
@@ -13351,12 +13365,13 @@
         "longitude": 139.8155416
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "萩",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:43837106",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "園内の棚がつくる「萩のトンネル」。通り抜けると頭上に枝が重なり、秋の見頃には紅紫色の小さな花が垂れる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "向島百花園",
       "nearest_stations": [
         {
@@ -13376,7 +13391,7 @@
           "station_id": "osm:node:7486249491:TokyoMetro.Hanzomon:6417196740"
         }
       ],
-      "openingHours": null,
+      "openingHours": "Mo-Su 09:00-17:00; Dec 29-Jan 03 off",
       "railway_lines": [
         "Toei.Asakusa",
         "TokyoMetro.Hanzomon"
@@ -13402,7 +13417,7 @@
       "types": [
         "garden"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -14368,12 +14383,13 @@
         "longitude": 139.6994785
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "檜",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:469908925",
-      "interestReason": "街の文化に触れる、編集選定の寺社。",
+      "interestReason": "南参道と北参道が出合う場所に、ヒノキで造られた十二メートルの大鳥居が立つ。近くに立つと、柱の太さがよく分かる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "明治神宮",
       "nearest_stations": [
         {
@@ -14464,7 +14480,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -15055,12 +15071,13 @@
         "longitude": 139.72624854999998
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "白",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:53436621",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "北区中央公園の入口に建つ白い洋館。かつて陸軍造兵廠の本部だった建物が、今は文化センターになっている。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "中央公園",
       "nearest_stations": [
         {
@@ -15106,7 +15123,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -15198,12 +15215,13 @@
         "longitude": 139.6870718
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "城",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:539768799",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "志村熊野神社の社殿が立つ高台は、戦国時代の志村城跡とされる。境内の碑が、昔ここに城があったことを伝える。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "志村熊野神社",
       "nearest_stations": [
         {
@@ -15240,7 +15258,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -15468,12 +15486,13 @@
         "longitude": 139.85383975000002
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "原",
       "discoveryScore": 74,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:54147513",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "新小岩駅に近い一方で、園内には視界の開けた芝生広場がある。街を歩いてきたら、広場の縁で空を見上げてみよう。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "新小岩公園",
       "nearest_stations": [
         {
@@ -15520,7 +15539,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-13T07:57:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -15762,12 +15781,13 @@
         "longitude": 139.62430705
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "香",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:56019109",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "四季の香公園の一角にバラ園があり、向かい側にはハーブ園がある。季節ごとに、葉や花の香りが近くを歩く人に届く。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "四季の香公園",
       "nearest_stations": [
         {
@@ -15804,7 +15824,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -15824,12 +15844,13 @@
         "longitude": 139.6339509
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "稲",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:56019118",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "光が丘の住宅街に残る、長屋門のある田んぼとため池。かつて一帯に広がっていた水田の景色を再現している。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "秋の陽公園",
       "nearest_stations": [
         {
@@ -15884,7 +15905,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -17688,12 +17709,13 @@
         "longitude": 139.68614595000003
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "参",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:669621505",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "碑文谷八幡宮の長い参道を歩いてみよう。住宅街から鳥居をくぐると、木々の続く道が境内へと導いてくれる。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "碑文谷八幡宮",
       "nearest_stations": [],
       "openingHours": null,
@@ -17719,7 +17741,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -18444,12 +18466,13 @@
         "longitude": 139.74040365000002
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "和",
       "discoveryScore": 0,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:700644710",
-      "interestReason": "公開データに掲載された、街歩きで立ち寄れる自然のスポットです。",
+      "interestReason": "広場の「愛し子」の像は、大田区が平和都市を宣言した記念に建てられた、公園のシンボル。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "平和の森公園",
       "nearest_stations": [],
       "openingHours": null,
@@ -18475,7 +18498,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-08T02:31:20+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -19236,12 +19259,13 @@
         "longitude": 139.8542917
       },
       "created_at": "2026-11-08T02:31:20+00:00",
+      "destinationClue": "冨",
       "discoveryScore": 73,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:764486215",
-      "interestReason": "公開データに掲載された、街の歴史や文化に触れられるスポットです。",
+      "interestReason": "社殿裏に、富士山に見立てた「飯塚冨士」がある。登拝はできないが、ふもとから昔の石段や灯籠が見える。",
       "isDemo": false,
-      "last_verified_at": "2026-11-08T02:31:20+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "飯塚冨士神社",
       "nearest_stations": [],
       "openingHours": null,
@@ -19277,7 +19301,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-03T20:09:52+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -19432,12 +19456,13 @@
         "longitude": 139.7637002
       },
       "created_at": "2026-11-07T23:40:27+00:00",
+      "destinationClue": "潮",
       "discoveryScore": 65,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:7836744",
-      "interestReason": "緑と景観を楽しむ、編集選定の庭園・公園。",
+      "interestReason": "浜離宮の大きな池には、東京湾の海水が入る。水門で潮の出入りを調節する、江戸時代から続く庭園の仕掛け。",
       "isDemo": false,
-      "last_verified_at": "2026-11-07T23:40:27+00:00",
+      "last_verified_at": "2026-12-15T14:46:13+00:00",
       "name": "浜離宮恩賜庭園",
       "nearest_stations": [
         {
@@ -19546,7 +19571,7 @@
       "types": [
         "garden"
       ],
-      "updated_at": "2026-11-07T23:40:27+00:00"
+      "updated_at": "2026-12-15T14:46:13+00:00"
     },
     {
       "admissionRequired": false,
@@ -21373,6 +21398,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 225,
+  "revision": 226,
   "schema_version": 1
 }
