@@ -6883,7 +6883,7 @@
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-12-10T08:16:29+00:00",
+          "retrieved_at": "2026-12-22T23:48:00+00:00",
           "source_id": "wikidata:Q11442760",
           "source_updated_at": "2024-02-29T12:41:30Z",
           "source_url": "https://www.wikidata.org/wiki/Q11442760"
@@ -6895,7 +6895,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2026-12-22T23:48:01+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 236,
+  "revision": 237,
   "schema_version": 1
 }
