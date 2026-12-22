@@ -1641,7 +1641,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "塾",
-      "discoveryScore": 65,
+      "discoveryScore": 60,
       "discovery_reason": "既存の編集選定",
       "id": "osm:node:1891354183",
       "interestReason": "境内の小さな木造家屋は、吉田松陰が教えた萩の松下村塾を再現したもの。外から塾舎の佇まいを眺めよう。",
@@ -1660,9 +1660,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:node:1891354183",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2023-11-19T20:31:29Z",
           "source_url": "https://www.openstreetmap.org/node/1891354183"
         }
       ],
@@ -1672,7 +1672,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-24T12:34:14+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -2346,7 +2346,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "幡",
-      "discoveryScore": 65,
+      "discoveryScore": 60,
       "discovery_reason": "既存の編集選定",
       "id": "osm:node:440069983",
       "interestReason": "成田東の白山神社は、かつて成宗村の白幡と呼ばれた一帯の鎮守。今も住宅街に、小さな鳥居と社殿が立つ。",
@@ -2376,9 +2376,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:node:440069983",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2022-08-13T04:49:06Z",
           "source_url": "https://www.openstreetmap.org/node/440069983"
         }
       ],
@@ -2388,7 +2388,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -9863,7 +9863,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "隣",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:178773903",
       "interestReason": "若林公園の緑の隣に松陰神社の境内がある。歴史を伝える神社と、近所の人が休む公園が並ぶ街角。",
@@ -9882,9 +9882,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:178773903",
-          "source_updated_at": "2023-11-13 16:28:39+00:00",
+          "source_updated_at": "2023-11-13T16:28:39Z",
           "source_url": "https://www.openstreetmap.org/way/178773903"
         }
       ],
@@ -9894,7 +9894,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -12742,7 +12742,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "蒸",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:35575524",
       "interestReason": "小さな信号機や横断歩道がある交通公園。奥には本物の蒸気機関車D51が保存されていて、散歩の途中でも外観を見学できる。",
@@ -12772,9 +12772,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:35575524",
-          "source_updated_at": "2023-09-13 06:38:38+00:00",
+          "source_updated_at": "2023-09-13T06:38:38Z",
           "source_url": "https://www.openstreetmap.org/way/35575524"
         }
       ],
@@ -12784,7 +12784,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -12994,7 +12994,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "縄",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:37193528",
       "interestReason": "縄文時代の遺跡に由来する塚山公園。園内には地面を掘り下げて建てた竪穴住居の復元があり、当時の暮らしを思い浮かべられる。",
@@ -13013,9 +13013,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:37193528",
-          "source_updated_at": "2010-07-03 12:44:15+00:00",
+          "source_updated_at": "2010-07-03T12:44:15Z",
           "source_url": "https://www.openstreetmap.org/way/37193528"
         }
       ],
@@ -13025,7 +13025,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -13262,7 +13262,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "流",
-      "discoveryScore": 78,
+      "discoveryScore": 73,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:way:41950501",
       "interestReason": "川の跡をたどる遊歩道。街の中に続くせせらぎ沿いを少し歩いてみよう。",
@@ -13281,9 +13281,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:41950501",
-          "source_updated_at": "2025-01-16T14:04:23+00:00",
+          "source_updated_at": "2025-01-16T14:04:23Z",
           "source_url": "https://www.openstreetmap.org/way/41950501"
         }
       ],
@@ -13293,7 +13293,7 @@
       "types": [
         "riverside"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -13557,7 +13557,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "苗",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:44889465",
       "interestReason": "浜田山の住宅街に小さな水田がある。地域の人の提案から生まれ、近所の子どもたちも田植えや収穫に参加してきた田んぼ。",
@@ -13576,9 +13576,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:44889465",
-          "source_updated_at": "2023-09-13 06:38:38+00:00",
+          "source_updated_at": "2023-09-13T06:38:38Z",
           "source_url": "https://www.openstreetmap.org/way/44889465"
         }
       ],
@@ -13588,7 +13588,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -14273,7 +14273,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "渠",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:46626379",
       "interestReason": "細長い園路は、今は地上から見えなくなった玉川上水の筋をたどる。かつて水を運んだ道を、木立の間から歩いていける。",
@@ -14292,9 +14292,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:46626379",
-          "source_updated_at": "2017-05-19 09:02:30+00:00",
+          "source_updated_at": "2017-05-19T09:02:30Z",
           "source_url": "https://www.openstreetmap.org/way/46626379"
         }
       ],
@@ -14304,7 +14304,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -14325,7 +14325,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "竈",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:46626498",
       "interestReason": "下高井戸おおぞら公園には、災害時にかまどとして使えるベンチがある。普段の休憩場所に、防災の工夫が組み込まれている。",
@@ -14344,9 +14344,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:46626498",
-          "source_updated_at": "2020-02-12 08:01:26+00:00",
+          "source_updated_at": "2020-02-12T08:01:26Z",
           "source_url": "https://www.openstreetmap.org/way/46626498"
         }
       ],
@@ -14356,7 +14356,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -14377,7 +14377,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "土",
-      "discoveryScore": 65,
+      "discoveryScore": 60,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:46954688",
       "interestReason": "鳥居をくぐって右手の階段へ。奉納相撲が行われる丸い土俵が、境内に残っている。",
@@ -14396,9 +14396,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:46954688",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2025-07-15T04:21:39Z",
           "source_url": "https://www.openstreetmap.org/way/46954688"
         }
       ],
@@ -14408,7 +14408,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-24T12:34:14+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -15608,7 +15608,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "猫",
-      "discoveryScore": 65,
+      "discoveryScore": 60,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:54150332",
       "interestReason": "三重塔を見上げて、彫り込まれた猫が何匹いるか探してみよう。",
@@ -15627,9 +15627,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:54150332",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2026-01-09T18:10:06Z",
           "source_url": "https://www.openstreetmap.org/way/54150332"
         }
       ],
@@ -15639,7 +15639,7 @@
       "types": [
         "buddhist_temple"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -17934,7 +17934,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "対",
-      "discoveryScore": 65,
+      "discoveryScore": 60,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:680908887",
       "interestReason": "神門の左右を見上げると、一対の大きなイチョウ。雄と雌の木が門を挟むように立つ「夫婦銀杏」。",
@@ -17964,9 +17964,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:680908887",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2025-07-07T19:01:55Z",
           "source_url": "https://www.openstreetmap.org/way/680908887"
         }
       ],
@@ -17976,7 +17976,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -20760,7 +20760,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "翡",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:94341946",
       "interestReason": "善福寺川沿いの和田堀池には、水鳥が身を隠せる中島の茂みがある。運がよければ、カワセミが水面近くを飛ぶ青い姿が見える。",
@@ -20790,9 +20790,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-22T01:21:59+00:00",
           "source_id": "osm:way:94341946",
-          "source_updated_at": "2019-04-16 15:07:15+00:00",
+          "source_updated_at": "2019-04-16T15:07:15Z",
           "source_url": "https://www.openstreetmap.org/way/94341946"
         }
       ],
@@ -20802,7 +20802,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-22T01:22:00+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 235,
+  "revision": 236,
   "schema_version": 1
 }
