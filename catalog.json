@@ -241,7 +241,7 @@
       },
       "created_at": "2026-11-08T08:46:12+00:00",
       "destinationClue": "豆",
-      "discoveryScore": 78,
+      "discoveryScore": 59,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:node:10553722974",
       "interestReason": "池袋のコーヒーロースター。少量ずつ焙煎した豆の中から、好みの風味を探してみよう。",
@@ -298,9 +298,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T08:46:12+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:node:10553722974",
-          "source_updated_at": "2026-03-25 22:17:40+00:00",
+          "source_updated_at": "2026-03-25T22:17:40Z",
           "source_url": "https://www.openstreetmap.org/node/10553722974"
         }
       ],
@@ -310,7 +310,7 @@
       "types": [
         "cafe"
       ],
-      "updated_at": "2026-11-24T12:34:14+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -331,7 +331,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "祠",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:10564425304",
       "interestReason": "中野坂上近くの住宅街に、中本一稲荷神社の小さな社がある。通りから石の鳥居を探すと、家並みの間に町のお稲荷さんが見つかる。",
@@ -406,9 +406,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:05+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:node:10564425304",
-          "source_updated_at": "2023-01-18 08:06:06+00:00",
+          "source_updated_at": "2023-01-18T08:06:06Z",
           "source_url": "https://www.openstreetmap.org/node/10564425304"
         }
       ],
@@ -418,7 +418,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -529,7 +529,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "鶏",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:11126578698",
       "interestReason": "中野坂上の家系ラーメン。店主が「鶏と醤油で喰わせる」と掲げる一杯は、まずスープをひと口。",
@@ -595,9 +595,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:06+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:node:11126578698",
-          "source_updated_at": "2026-10-12 06:58:13+00:00",
+          "source_updated_at": "2026-11-21T01:11:58Z",
           "source_url": "https://www.openstreetmap.org/node/11126578698"
         }
       ],
@@ -607,7 +607,7 @@
       "types": [
         "restaurant"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -1542,7 +1542,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "坂",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:14188380701",
       "interestReason": "夏目漱石の生誕地にちなむ夏目坂の近く。住宅街の小さなカフェで、宮島のロースターが焙煎したコーヒーを楽しめる。",
@@ -1608,9 +1608,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:13+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:node:14188380701",
-          "source_updated_at": "2026-09-18 00:48:43+00:00",
+          "source_updated_at": "2026-09-18T00:48:43Z",
           "source_url": "https://www.openstreetmap.org/node/14188380701"
         }
       ],
@@ -1620,7 +1620,7 @@
       "types": [
         "cafe"
       ],
-      "updated_at": "2026-11-24T12:34:14+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -2906,7 +2906,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "熊",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:4969266321",
       "interestReason": "板橋の熊野町熊野神社。境内には「なで熊」など、名前にちなんだ熊の姿があちこちに隠れている。",
@@ -2972,9 +2972,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:30:56+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:node:4969266321",
-          "source_updated_at": "2025-12-31 11:28:59+00:00",
+          "source_updated_at": "2025-12-31T11:28:59Z",
           "source_url": "https://www.openstreetmap.org/node/4969266321"
         }
       ],
@@ -2984,7 +2984,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -3347,7 +3347,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "楓",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:6268933238",
       "interestReason": "中野サンモールのパン屋さん。丸いメロンパンを割ると、メープルバターが香る。",
@@ -3404,9 +3404,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:30:58+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:node:6268933238",
-          "source_updated_at": "2026-10-19 02:16:38+00:00",
+          "source_updated_at": "2026-10-19T02:16:38Z",
           "source_url": "https://www.openstreetmap.org/node/6268933238"
         }
       ],
@@ -3416,7 +3416,7 @@
       "types": [
         "bakery"
       ],
-      "updated_at": "2026-11-24T12:43:11+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -4612,7 +4612,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "湧",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:relation:4671380",
       "interestReason": "谷あいを歩き、木立の中で湧水が池へ向かう流れを探そう。",
@@ -4678,9 +4678,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:relation:4671380",
-          "source_updated_at": "2026-02-27T20:37:30+00:00",
+          "source_updated_at": "2026-02-27T20:37:30Z",
           "source_url": "https://www.openstreetmap.org/relation/4671380"
         }
       ],
@@ -4690,7 +4690,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -6437,7 +6437,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "彫",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1198307730",
       "interestReason": "中井の鎮守、御霊神社。奥の本殿は区指定文化財で、建物に施された彫刻に江戸時代の仕事が残る。",
@@ -6485,9 +6485,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:18+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:way:1198307730",
-          "source_updated_at": "2026-08-22 21:18:05+00:00",
+          "source_updated_at": "2026-08-22T21:18:05Z",
           "source_url": "https://www.openstreetmap.org/way/1198307730"
         }
       ],
@@ -6497,7 +6497,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -7704,7 +7704,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "角",
-      "discoveryScore": 65,
+      "discoveryScore": 61,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:145524218",
       "interestReason": "六賢台を外から見上げると、朱色の建物に六つの角がある。屋根の輪郭を目でたどってみよう。",
@@ -7734,9 +7734,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:way:145524218",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2026-06-27T09:42:21Z",
           "source_url": "https://www.openstreetmap.org/way/145524218"
         }
       ],
@@ -7746,7 +7746,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:25:24+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -9237,7 +9237,7 @@
       },
       "created_at": "2026-11-12T07:00:41+00:00",
       "destinationClue": "彫",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "自治体・管理者の施設案内を確認",
       "id": "osm:way:170294476",
       "interestReason": "木々と広場の間を歩いて、園内に点在する彫刻を探そう。",
@@ -9294,9 +9294,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-12T07:00:41+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:way:170294476",
-          "source_updated_at": "2025-11-27 06:01:21+00:00",
+          "source_updated_at": "2025-11-27T06:01:21Z",
           "source_url": "https://www.openstreetmap.org/way/170294476"
         }
       ],
@@ -9306,7 +9306,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -10402,7 +10402,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "峰",
-      "discoveryScore": 65,
+      "discoveryScore": 61,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:209465552",
       "interestReason": "山手線内で最も標高が高いとされる箱根山。かつて尾張徳川家の庭園に造られた築山で、高さは四十四・六メートル。工事区間は現地の案内に従おう。",
@@ -10486,9 +10486,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:way:209465552",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2026-04-16T15:59:14Z",
           "source_url": "https://www.openstreetmap.org/way/209465552"
         }
       ],
@@ -10498,7 +10498,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -11248,7 +11248,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "旋",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:257727646",
       "interestReason": "ケヤキの木陰にある牛込弁天公園。複合遊具のすべり台が、出口に向かってくるっと回る。",
@@ -11323,9 +11323,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:way:257727646",
-          "source_updated_at": "2019-05-21 06:09:07+00:00",
+          "source_updated_at": "2019-05-21T06:09:07Z",
           "source_url": "https://www.openstreetmap.org/way/257727646"
         }
       ],
@@ -11335,7 +11335,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -13314,7 +13314,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "旧",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:430895852",
       "interestReason": "この公園の脇を流れるのは神田川。かつてこの区間を流れる川は江戸川と呼ばれ、夜桜見物の船も出たという。",
@@ -13371,9 +13371,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:way:430895852",
-          "source_updated_at": "2025-07-20 16:27:47+00:00",
+          "source_updated_at": "2025-07-20T16:27:47Z",
           "source_url": "https://www.openstreetmap.org/way/430895852"
         }
       ],
@@ -13383,7 +13383,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": true,
@@ -16903,7 +16903,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "梢",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:62284147",
       "interestReason": "樹林広場の小道では、見上げるほど高い木々が東屋を囲む。この緑に恵まれた一帯には、かつて療養所が置かれていた。",
@@ -16933,9 +16933,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:way:62284147",
-          "source_updated_at": "2020-07-13 10:17:20+00:00",
+          "source_updated_at": "2020-07-13T10:17:20Z",
           "source_url": "https://www.openstreetmap.org/way/62284147"
         }
       ],
@@ -16945,7 +16945,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -20661,7 +20661,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "泉",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:94093773",
       "interestReason": "湧き水にちなんだ名を持つ庭園。池をぐるりと囲む園路を歩いてみよう。",
@@ -20727,9 +20727,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-23T23:43:17+00:00",
           "source_id": "osm:way:94093773",
-          "source_updated_at": "2022-09-30 04:34:58+00:00",
+          "source_updated_at": "2022-09-30T04:34:58Z",
           "source_url": "https://www.openstreetmap.org/way/94093773"
         }
       ],
@@ -20739,7 +20739,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-23T23:43:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 237,
+  "revision": 238,
   "schema_version": 1
 }
