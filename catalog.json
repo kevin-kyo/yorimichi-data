@@ -2094,7 +2094,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "鍋",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:4249869679",
       "interestReason": "住吉の「相撲ばる 魁ちゃん」。元力士が営む店で、相撲部屋ゆかりのちゃんこ鍋を味わえる。",
@@ -2151,9 +2151,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:30:56+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:node:4249869679",
-          "source_updated_at": "2026-01-05 04:24:34+00:00",
+          "source_updated_at": "2026-01-05T04:24:34Z",
           "source_url": "https://www.openstreetmap.org/node/4249869679"
         }
       ],
@@ -2163,7 +2163,7 @@
       "types": [
         "restaurant"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -3730,7 +3730,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "材",
-      "discoveryScore": 65,
+      "discoveryScore": 61,
       "discovery_reason": "既存の編集選定",
       "id": "osm:relation:10288254",
       "interestReason": "北園の「ミニ木蔵」は、材木を水に浮かべて保管した貯木場の再現。岸の切石にも昔の仕事の跡が残る。",
@@ -3778,9 +3778,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:relation:10288254",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2025-04-16T04:22:55Z",
           "source_url": "https://www.openstreetmap.org/relation/10288254"
         }
       ],
@@ -3790,7 +3790,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:34:14+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -4540,7 +4540,7 @@
       },
       "created_at": "2026-11-08T08:46:12+00:00",
       "destinationClue": "刻",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:relation:3942802",
       "interestReason": "亀戸中央公園のA地区では、遊び場の向こうに時計塔が立つ。かつてこの一帯を占めていたのは工場だった。",
@@ -4579,9 +4579,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T08:46:12+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:relation:3942802",
-          "source_updated_at": null,
+          "source_updated_at": "2023-05-08T03:39:37Z",
           "source_url": "https://www.openstreetmap.org/relation/3942802"
         }
       ],
@@ -4591,7 +4591,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -4945,7 +4945,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "橋",
-      "discoveryScore": 65,
+      "discoveryScore": 60,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:100599675",
       "interestReason": "心字池の上を大きく弧を描いて渡る太鼓橋に注目。",
@@ -5002,9 +5002,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:100599675",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2025-07-29T05:53:04Z",
           "source_url": "https://www.openstreetmap.org/way/100599675"
         }
       ],
@@ -5014,7 +5014,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -5035,7 +5035,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "岸",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:way:1010959711",
       "interestReason": "汐入と東白鬚。隅田川の両岸に広がる公園を橋の上から見比べよう。",
@@ -5065,9 +5065,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:1010959711",
-          "source_updated_at": "2025-01-28T00:46:56+00:00",
+          "source_updated_at": "2025-01-28T00:46:56Z",
           "source_url": "https://www.openstreetmap.org/way/1010959711"
         }
       ],
@@ -5077,7 +5077,7 @@
       "types": [
         "footbridge"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -6653,7 +6653,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "盆",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:1280766066",
       "interestReason": "松島の住宅街にある遊び場。普段はすべり台やブランコのある近所の広場で、夏には町の盆踊り会場にもなる。",
@@ -6683,9 +6683,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:19+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:1280766066",
-          "source_updated_at": "2025-07-05 01:45:43+00:00",
+          "source_updated_at": "2025-07-05T01:45:43Z",
           "source_url": "https://www.openstreetmap.org/way/1280766066"
         }
       ],
@@ -6695,7 +6695,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -8202,7 +8202,7 @@
       },
       "created_at": "2026-11-08T08:46:12+00:00",
       "destinationClue": "植",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:way:156575113",
       "interestReason": "亀戸浅間公園では、遊具やベンチの改修とともにクロマツやヤマザクラなどを植える工事が進む。広場の利用は工事が終わってから。",
@@ -8241,9 +8241,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T08:46:12+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:156575113",
-          "source_updated_at": "2021-07-04 07:28:43+00:00",
+          "source_updated_at": "2021-07-04T07:28:43Z",
           "source_url": "https://www.openstreetmap.org/way/156575113"
         }
       ],
@@ -8253,7 +8253,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -8679,7 +8679,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "錨",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:157812973",
       "interestReason": "隅田川の水運を守る水神さま。境内には石の亀や船の錨があり、川を行き交った人たちとのつながりを伝えている。",
@@ -8709,9 +8709,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:157812973",
-          "source_updated_at": "2023-05-04 03:21:33+00:00",
+          "source_updated_at": "2023-05-04T03:21:33Z",
           "source_url": "https://www.openstreetmap.org/way/157812973"
         }
       ],
@@ -8721,7 +8721,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -11700,7 +11700,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "水",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:way:261476580",
       "interestReason": "街の中を行く細い水路。水の流れに沿って遊歩道を歩いてみよう。",
@@ -11730,9 +11730,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:261476580",
-          "source_updated_at": "2023-06-01T23:30:51+00:00",
+          "source_updated_at": "2023-06-01T23:30:51Z",
           "source_url": "https://www.openstreetmap.org/way/261476580"
         }
       ],
@@ -11744,7 +11744,7 @@
         "park",
         "riverside"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -12170,7 +12170,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "曲",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:30462674",
       "interestReason": "隅田川が大きく曲がるところに広がる公園。川沿いを歩くと、岸のカーブに沿って少しずつ眺めが変わっていく。",
@@ -12209,9 +12209,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:30462674",
-          "source_updated_at": "2022-05-18 11:05:37+00:00",
+          "source_updated_at": "2022-05-18T11:05:37Z",
           "source_url": "https://www.openstreetmap.org/way/30462674"
         }
       ],
@@ -12221,7 +12221,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:43:11+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -12679,7 +12679,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "壁",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:34016460",
       "interestReason": "公園の東に沿って集合住宅が長く並ぶ。火災が広がったときに避難する人を守る、防火壁の役割を持つ建物。",
@@ -12709,9 +12709,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:34016460",
-          "source_updated_at": "2023-03-16 06:05:59+00:00",
+          "source_updated_at": "2023-03-16T06:05:59Z",
           "source_url": "https://www.openstreetmap.org/way/34016460"
         }
       ],
@@ -12721,7 +12721,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:43:11+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -13404,7 +13404,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "萩",
-      "discoveryScore": 65,
+      "discoveryScore": 61,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:43837106",
       "interestReason": "園内の棚がつくる「萩のトンネル」。通り抜けると頭上に枝が重なり、秋の見頃には紅紫色の小さな花が垂れる。",
@@ -13443,9 +13443,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:43837106",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2026-05-26T07:36:11Z",
           "source_url": "https://www.openstreetmap.org/way/43837106"
         }
       ],
@@ -13455,7 +13455,7 @@
       "types": [
         "garden"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -15566,16 +15566,16 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:54147513",
-          "source_updated_at": "2026-01-01 18:40:13+00:00",
+          "source_updated_at": "2026-01-01T18:40:13Z",
           "source_url": "https://www.openstreetmap.org/way/54147513"
         },
         {
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-12-13T07:57:26+00:00",
+          "retrieved_at": "2026-12-25T23:25:21+00:00",
           "source_id": "wikidata:Q20045003",
           "source_updated_at": "2026-11-18T18:34:31Z",
           "source_url": "https://www.wikidata.org/wiki/Q20045003"
@@ -15587,7 +15587,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -18795,7 +18795,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "閘",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:71650320",
       "interestReason": "風の広場に残る旧小松川閘門。水位の違う川の間で船を通すための水門だった。",
@@ -18825,9 +18825,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:71650320",
-          "source_updated_at": "2024-12-13 10:42:37+00:00",
+          "source_updated_at": "2024-12-13T10:42:37Z",
           "source_url": "https://www.openstreetmap.org/way/71650320"
         }
       ],
@@ -18837,7 +18837,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -20988,7 +20988,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "浦",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:way:956546673",
       "interestReason": "橋の歩道から、ゆるく折れ曲がる隅田川と汐入の水辺を見渡そう。",
@@ -21027,9 +21027,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:956546673",
-          "source_updated_at": "2022-05-15T04:33:36+00:00",
+          "source_updated_at": "2022-05-15T04:33:36Z",
           "source_url": "https://www.openstreetmap.org/way/956546673"
         }
       ],
@@ -21039,7 +21039,7 @@
       "types": [
         "footbridge"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -21060,7 +21060,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "茶",
-      "discoveryScore": 65,
+      "discoveryScore": 60,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:961273462",
       "interestReason": "大島二丁目の愛宕神社は、俳人の小林一茶が一時住んだと伝わる場所。今も通り沿いに登録文化財の石の鳥居が立つ。",
@@ -21108,9 +21108,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:961273462",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2026-01-20T12:45:47Z",
           "source_url": "https://www.openstreetmap.org/way/961273462"
         }
       ],
@@ -21120,7 +21120,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -21204,7 +21204,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "弧",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:way:970351279",
       "interestReason": "川の真ん中で高くなるアーチ。左右へなだらかに下がる形を眺めよう。",
@@ -21234,9 +21234,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2026-12-25T23:25:20+00:00",
           "source_id": "osm:way:970351279",
-          "source_updated_at": "2023-10-02T02:10:28+00:00",
+          "source_updated_at": "2023-10-02T02:10:28Z",
           "source_url": "https://www.openstreetmap.org/way/970351279"
         }
       ],
@@ -21246,7 +21246,7 @@
       "types": [
         "footbridge"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-25T23:25:22+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 239,
+  "revision": 240,
   "schema_version": 1
 }
