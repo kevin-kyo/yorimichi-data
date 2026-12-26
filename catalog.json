@@ -3005,7 +3005,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "栗",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:5965687085",
       "interestReason": "田柄の和菓子店で、季節の菓子を見てみよう。「練馬のくり丸」は、区内で採れた栗を使う期間限定のお菓子。",
@@ -3053,9 +3053,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:30:58+00:00",
+          "retrieved_at": "2026-12-26T22:45:53+00:00",
           "source_id": "osm:node:5965687085",
-          "source_updated_at": "2026-01-14 05:21:31+00:00",
+          "source_updated_at": "2026-01-14T05:21:31Z",
           "source_url": "https://www.openstreetmap.org/node/5965687085"
         }
       ],
@@ -3065,7 +3065,7 @@
       "types": [
         "confectionery"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-26T22:45:55+00:00"
     },
     {
       "admissionRequired": false,
@@ -3194,7 +3194,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "金",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:6019602281",
       "interestReason": "田柄の愛宕神社では、かつて火よけを願う人が祭りで金魚を持ち帰った。境内の水神宮の碑には、用水を引いて造った池の面影が残る。",
@@ -3242,9 +3242,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:30:58+00:00",
+          "retrieved_at": "2026-12-26T22:45:53+00:00",
           "source_id": "osm:node:6019602281",
-          "source_updated_at": "2026-07-24 05:09:18+00:00",
+          "source_updated_at": "2026-07-24T05:09:18Z",
           "source_url": "https://www.openstreetmap.org/node/6019602281"
         }
       ],
@@ -3254,7 +3254,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-26T22:45:55+00:00"
     },
     {
       "admissionRequired": false,
@@ -8783,16 +8783,16 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-26T22:45:53+00:00",
           "source_id": "osm:way:158319653",
-          "source_updated_at": "2026-03-18 22:23:06+00:00",
+          "source_updated_at": "2026-03-18T22:23:06Z",
           "source_url": "https://www.openstreetmap.org/way/158319653"
         },
         {
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-12-14T08:35:02+00:00",
+          "retrieved_at": "2026-12-26T22:45:54+00:00",
           "source_id": "wikidata:Q97613695",
           "source_updated_at": "2026-10-22T22:07:24Z",
           "source_url": "https://www.wikidata.org/wiki/Q97613695"
@@ -8804,7 +8804,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-26T22:45:55+00:00"
     },
     {
       "admissionRequired": false,
@@ -12357,7 +12357,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "継",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:32305435",
       "interestReason": "売店と観賞池の間にイチョウ並木が続く。公園ができる前、この地にあったグラントハイツの木を植え継いだもの。",
@@ -12405,9 +12405,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-26T22:45:53+00:00",
           "source_id": "osm:way:32305435",
-          "source_updated_at": "2025-02-16 01:41:47+00:00",
+          "source_updated_at": "2025-02-16T01:41:47Z",
           "source_url": "https://www.openstreetmap.org/way/32305435"
         }
       ],
@@ -12417,7 +12417,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2026-12-26T22:45:55+00:00"
     },
     {
       "admissionRequired": false,
@@ -15831,7 +15831,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "香",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:56019109",
       "interestReason": "四季の香公園の一角にバラ園があり、向かい側にはハーブ園がある。季節ごとに、葉や花の香りが近くを歩く人に届く。",
@@ -15861,9 +15861,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-26T22:45:53+00:00",
           "source_id": "osm:way:56019109",
-          "source_updated_at": "2021-05-02 18:51:29+00:00",
+          "source_updated_at": "2021-05-02T18:51:29Z",
           "source_url": "https://www.openstreetmap.org/way/56019109"
         }
       ],
@@ -15873,7 +15873,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2026-12-26T22:45:55+00:00"
     },
     {
       "admissionRequired": false,
@@ -15894,7 +15894,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "稲",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:56019118",
       "interestReason": "光が丘の住宅街に残る、長屋門のある田んぼとため池。かつて一帯に広がっていた水田の景色を再現している。",
@@ -15942,9 +15942,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-26T22:45:53+00:00",
           "source_id": "osm:way:56019118",
-          "source_updated_at": "2025-10-30 03:12:50+00:00",
+          "source_updated_at": "2025-10-30T03:12:50Z",
           "source_url": "https://www.openstreetmap.org/way/56019118"
         }
       ],
@@ -15954,7 +15954,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2026-12-26T22:45:55+00:00"
     },
     {
       "admissionRequired": false,
@@ -16840,7 +16840,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "泉",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:62212950",
       "interestReason": "高島平側の中央地区には、広い園路に面した噴水池がある。夏は水遊びに使われる、赤塚公園の街側の広場。",
@@ -16870,9 +16870,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-26T22:45:53+00:00",
           "source_id": "osm:way:62212950",
-          "source_updated_at": "2026-01-01 19:34:18+00:00",
+          "source_updated_at": "2026-01-01T19:34:18Z",
           "source_url": "https://www.openstreetmap.org/way/62212950"
         }
       ],
@@ -16882,7 +16882,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-26T22:45:55+00:00"
     },
     {
       "admissionRequired": false,
@@ -20499,7 +20499,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "丸",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:92028790",
       "interestReason": "光が丘の夏の雲公園に、丸太でできた「わんぱく広場」がある。丸太の並びを横目に、芝生へ回ってみよう。",
@@ -20529,9 +20529,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-26T22:45:53+00:00",
           "source_id": "osm:way:92028790",
-          "source_updated_at": "2025-07-23 10:08:25+00:00",
+          "source_updated_at": "2025-07-23T10:08:25Z",
           "source_url": "https://www.openstreetmap.org/way/92028790"
         }
       ],
@@ -20541,7 +20541,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-26T22:45:55+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 240,
+  "revision": 241,
   "schema_version": 1
 }
