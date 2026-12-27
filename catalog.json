@@ -1889,7 +1889,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "形",
-      "discoveryScore": 0,
+      "discoveryScore": 66,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:2558053466",
       "interestReason": "赤羽の商店街に並ぶ丸、三角、四角。鈴木大拙の禅に着想を得て、登坂秀雄が造った彫刻「○△□大拙考」。",
@@ -1919,9 +1919,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:30:54+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:node:2558053466",
-          "source_updated_at": "2013-11-30 02:53:33+00:00",
+          "source_updated_at": "2013-11-30T02:53:33Z",
           "source_url": "https://www.openstreetmap.org/node/2558053466"
         }
       ],
@@ -1931,7 +1931,7 @@
       "types": [
         "public_art"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -4360,7 +4360,7 @@
       },
       "created_at": "2026-11-08T08:46:12+00:00",
       "destinationClue": "茅",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公式の施設・利用案内を確認",
       "id": "osm:relation:17981647",
       "interestReason": "栗原遺跡に立つ復元住居の、茅で葺いた屋根を見てみよう。",
@@ -4399,9 +4399,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T08:46:12+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:relation:17981647",
-          "source_updated_at": null,
+          "source_updated_at": "2026-08-05T13:39:33Z",
           "source_url": "https://www.openstreetmap.org/relation/17981647"
         }
       ],
@@ -4411,7 +4411,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -5574,16 +5574,16 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:105746222",
-          "source_updated_at": "2020-11-23 07:05:51+00:00",
+          "source_updated_at": "2020-11-23T07:05:51Z",
           "source_url": "https://www.openstreetmap.org/way/105746222"
         },
         {
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-12-15T14:39:26+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "wikidata:Q11630202",
           "source_updated_at": "2026-07-11T05:40:14Z",
           "source_url": "https://www.wikidata.org/wiki/Q11630202"
@@ -5595,7 +5595,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -6365,7 +6365,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "涼",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:118268900",
       "interestReason": "王子村の名主が、滝を造り茶を育てた屋敷の跡。今は斜面と池のある公園で、工事中は開いている園路から庭を眺められる。",
@@ -6404,9 +6404,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:118268900",
-          "source_updated_at": "2018-12-17 14:07:17+00:00",
+          "source_updated_at": "2018-12-17T14:07:17Z",
           "source_url": "https://www.openstreetmap.org/way/118268900"
         }
       ],
@@ -6416,7 +6416,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -8924,7 +8924,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "鉄",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:162243162",
       "interestReason": "蓮根の城北交通公園に、蒸気機関車D51が保存されている。車輪の大きさを近くで見てから、となりの小型機関車とも比べてみよう。",
@@ -8954,9 +8954,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:162243162",
-          "source_updated_at": "2022-10-25 23:27:09+00:00",
+          "source_updated_at": "2022-10-25T23:27:09Z",
           "source_url": "https://www.openstreetmap.org/way/162243162"
         }
       ],
@@ -8966,7 +8966,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -11042,16 +11042,16 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:242000476",
-          "source_updated_at": "2021-10-26 13:22:45+00:00",
+          "source_updated_at": "2021-10-26T13:22:45Z",
           "source_url": "https://www.openstreetmap.org/way/242000476"
         },
         {
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-12-15T14:39:26+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "wikidata:Q11635927",
           "source_updated_at": "2024-02-29T12:49:03Z",
           "source_url": "https://www.wikidata.org/wiki/Q11635927"
@@ -11063,7 +11063,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -11125,16 +11125,16 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:242000513",
-          "source_updated_at": "2020-11-23 07:05:52+00:00",
+          "source_updated_at": "2020-11-23T07:05:52Z",
           "source_url": "https://www.openstreetmap.org/way/242000513"
         },
         {
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-12-15T14:39:26+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "wikidata:Q11635950",
           "source_updated_at": "2024-02-29T12:49:03Z",
           "source_url": "https://www.wikidata.org/wiki/Q11635950"
@@ -11146,7 +11146,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": true,
@@ -15057,7 +15057,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "結",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:528397003",
       "interestReason": "旧中山道沿いの米穀店を改装したおむすび屋。板橋宿の古い店構えを眺めながら、今日の一個を選べる。月曜定休。",
@@ -15087,9 +15087,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:528397003",
-          "source_updated_at": "2025-07-01 09:14:16+00:00",
+          "source_updated_at": "2025-07-01T09:14:16Z",
           "source_url": "https://www.openstreetmap.org/way/528397003"
         }
       ],
@@ -15099,7 +15099,7 @@
       "types": [
         "restaurant"
       ],
-      "updated_at": "2026-12-15T14:55:41+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -15120,7 +15120,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "白",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:53436621",
       "interestReason": "北区中央公園の入口に建つ白い洋館。かつて陸軍造兵廠の本部だった建物が、今は文化センターになっている。",
@@ -15159,9 +15159,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:53436621",
-          "source_updated_at": "2025-01-01 12:21:57+00:00",
+          "source_updated_at": "2025-01-01T12:21:57Z",
           "source_url": "https://www.openstreetmap.org/way/53436621"
         }
       ],
@@ -15171,7 +15171,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -15264,7 +15264,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "城",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:539768799",
       "interestReason": "志村熊野神社の社殿が立つ高台は、戦国時代の志村城跡とされる。境内の碑が、昔ここに城があったことを伝える。",
@@ -15294,9 +15294,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:539768799",
-          "source_updated_at": "2022-08-13 02:12:07+00:00",
+          "source_updated_at": "2022-08-13T02:12:07Z",
           "source_url": "https://www.openstreetmap.org/way/539768799"
         }
       ],
@@ -15306,7 +15306,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -16362,7 +16362,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "吊",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:way:598072341",
       "interestReason": "石神井川の旧流路の上に、小さな緑の吊り橋がかかっている。",
@@ -16401,9 +16401,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:598072341",
-          "source_updated_at": "2023-01-21T21:54:23+00:00",
+          "source_updated_at": "2023-01-21T21:54:23Z",
           "source_url": "https://www.openstreetmap.org/way/598072341"
         }
       ],
@@ -16413,7 +16413,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -17398,7 +17398,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "乗",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:655914297",
       "interestReason": "自転車で交通ルールを練習でき、都電と都バスの実物展示でも親しまれた公園。現在は園地の再整備中で、貸出と展示は休止している。",
@@ -17446,9 +17446,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:17+00:00",
+          "retrieved_at": "2026-12-27T22:51:07+00:00",
           "source_id": "osm:way:655914297",
-          "source_updated_at": "2019-02-10 05:13:04+00:00",
+          "source_updated_at": "2019-02-10T05:13:04Z",
           "source_url": "https://www.openstreetmap.org/way/655914297"
         }
       ],
@@ -17458,7 +17458,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-27T22:51:08+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 241,
+  "revision": 242,
   "schema_version": 1
 }
