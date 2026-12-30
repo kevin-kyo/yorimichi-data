@@ -3437,7 +3437,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "挟",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:7454130385",
       "interestReason": "亀有のコッペパン専門店。甘い具もおかずも、細長いパンに挟んで楽しめる。売り切れ次第閉店。",
@@ -3456,9 +3456,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:02+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:node:7454130385",
-          "source_updated_at": "2026-05-29 08:46:10+00:00",
+          "source_updated_at": "2026-05-29T08:46:10Z",
           "source_url": "https://www.openstreetmap.org/node/7454130385"
         }
       ],
@@ -3468,7 +3468,7 @@
       "types": [
         "bakery"
       ],
-      "updated_at": "2026-11-24T12:34:14+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -3678,7 +3678,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "煮",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:8512094818",
       "interestReason": "立石のベーカリー。牛肉を煮込んで作るカレーパンには、角切り肉がごろっと入っている。",
@@ -3697,9 +3697,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:03+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:node:8512094818",
-          "source_updated_at": "2026-06-04 22:16:10+00:00",
+          "source_updated_at": "2026-06-04T22:16:10Z",
           "source_url": "https://www.openstreetmap.org/node/8512094818"
         }
       ],
@@ -3709,7 +3709,7 @@
       "types": [
         "bakery"
       ],
-      "updated_at": "2026-11-24T12:43:11+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -6948,9 +6948,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:way:134796979",
-          "source_updated_at": "2024-10-30 18:57:32+00:00",
+          "source_updated_at": "2024-10-30T18:57:32Z",
           "source_url": "https://www.openstreetmap.org/way/134796979"
         },
         {
@@ -6969,7 +6969,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-17T00:54:30+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -7857,7 +7857,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "幹",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:149320360",
       "interestReason": "メタセコイアの森で、空へすっと伸びる幹を見上げよう。足元から梢まで、まっすぐな線が続く。",
@@ -7876,9 +7876,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:way:149320360",
-          "source_updated_at": "2025-08-05 16:00:11+00:00",
+          "source_updated_at": "2025-08-05T16:00:11Z",
           "source_url": "https://www.openstreetmap.org/way/149320360"
         }
       ],
@@ -7888,7 +7888,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:25:24+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -10591,7 +10591,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "囃",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:217544141",
       "interestReason": "金町の葛西神社は、江戸の祭りに広まった葛西囃子の発祥地と伝わる。境内には神社の由緒を伝える石碑が立つ。",
@@ -10610,9 +10610,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:way:217544141",
-          "source_updated_at": "2025-07-29 09:24:03+00:00",
+          "source_updated_at": "2025-07-29T09:24:03Z",
           "source_url": "https://www.openstreetmap.org/way/217544141"
         }
       ],
@@ -10622,7 +10622,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -10643,7 +10643,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "屋",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:219476464",
       "interestReason": "小菅水再生センターの屋上に上がると、日本庭園と芝生の広場が広がる。歩いている足元では下水が処理されている。",
@@ -10673,9 +10673,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:way:219476464",
-          "source_updated_at": "2022-09-02 02:35:58+00:00",
+          "source_updated_at": "2022-09-02T02:35:58Z",
           "source_url": "https://www.openstreetmap.org/way/219476464"
         }
       ],
@@ -10685,7 +10685,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": true,
@@ -14645,7 +14645,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "緑",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:492228028",
       "interestReason": "東京理科大学のキャンパスを包む公園。南側の原っぱ広場には、芝生を縁取る木立と小さな池や流れがある。",
@@ -14664,9 +14664,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:way:492228028",
-          "source_updated_at": "2023-09-19 20:00:36+00:00",
+          "source_updated_at": "2023-09-19T20:00:36Z",
           "source_url": "https://www.openstreetmap.org/way/492228028"
         }
       ],
@@ -14676,7 +14676,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -16560,7 +16560,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "菖",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:61134970",
       "interestReason": "しょうぶ田の間に木道が通っている。初夏には色や模様の違うハナショウブを、水辺のすぐ近くから見比べられる。",
@@ -16590,9 +16590,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:way:61134970",
-          "source_updated_at": "2023-09-19 20:00:36+00:00",
+          "source_updated_at": "2023-09-19T20:00:36Z",
           "source_url": "https://www.openstreetmap.org/way/61134970"
         }
       ],
@@ -16602,7 +16602,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -17819,7 +17819,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "鬼",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:669701743",
       "interestReason": "東綾瀬の下河原公園では、岩山と大きな顔が遊び場の目印。夏の水遊びの時期が過ぎても、不思議な造形は園内に残る。",
@@ -17849,9 +17849,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:17+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:way:669701743",
-          "source_updated_at": "2019-02-11 12:58:05+00:00",
+          "source_updated_at": "2019-02-11T12:58:05Z",
           "source_url": "https://www.openstreetmap.org/way/669701743"
         }
       ],
@@ -17861,7 +17861,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -19347,9 +19347,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:17+00:00",
+          "retrieved_at": "2026-12-30T00:33:19+00:00",
           "source_id": "osm:way:764486215",
-          "source_updated_at": "2026-08-25 02:03:03+00:00",
+          "source_updated_at": "2026-08-25T02:03:03Z",
           "source_url": "https://www.openstreetmap.org/way/764486215"
         },
         {
@@ -19368,7 +19368,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-17T00:54:30+00:00"
+      "updated_at": "2026-12-30T00:33:20+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 243,
+  "revision": 244,
   "schema_version": 1
 }
