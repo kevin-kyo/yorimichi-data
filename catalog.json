@@ -8098,7 +8098,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "基",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:155173124",
       "interestReason": "若洲の風力発電施設の跡地は、大型遊具のある広場へ生まれ変わる予定。多目的広場は改修中で、開園に向け整備が進む。",
@@ -8117,9 +8117,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2026-12-31T00:26:54+00:00",
           "source_id": "osm:way:155173124",
-          "source_updated_at": "2022-12-11 15:20:57+00:00",
+          "source_updated_at": "2022-12-11T15:20:57Z",
           "source_url": "https://www.openstreetmap.org/way/155173124"
         }
       ],
@@ -8129,7 +8129,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2026-12-31T00:26:56+00:00"
     },
     {
       "admissionRequired": false,
@@ -16788,7 +16788,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "翼",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:617760496",
       "interestReason": "海沿いの園路から東京ゲートブリッジを眺めてみよう。左右からせり出す鉄骨の輪郭が、海の上で翼を広げたように見える。",
@@ -16807,9 +16807,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:17+00:00",
+          "retrieved_at": "2026-12-31T00:26:54+00:00",
           "source_id": "osm:way:617760496",
-          "source_updated_at": "2025-12-11 02:57:18+00:00",
+          "source_updated_at": "2025-12-11T02:57:18Z",
           "source_url": "https://www.openstreetmap.org/way/617760496"
         }
       ],
@@ -16819,7 +16819,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2026-12-31T00:26:56+00:00"
     },
     {
       "admissionRequired": false,
@@ -17365,7 +17365,7 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-12-24T23:26:37+00:00",
+          "retrieved_at": "2026-12-31T00:26:54+00:00",
           "source_id": "osm:way:654165797",
           "source_updated_at": "2024-11-01T22:29:56Z",
           "source_url": "https://www.openstreetmap.org/way/654165797"
@@ -17377,7 +17377,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-24T23:26:39+00:00"
+      "updated_at": "2026-12-31T00:26:56+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 244,
+  "revision": 245,
   "schema_version": 1
 }
