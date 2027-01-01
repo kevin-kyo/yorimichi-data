@@ -1837,7 +1837,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "移",
-      "discoveryScore": 65,
+      "discoveryScore": 60,
       "discovery_reason": "既存の編集選定",
       "id": "osm:node:2496164448",
       "interestReason": "等々力不動尊の山門は、かつて満願寺にあった門を移したもの。渓谷を見下ろす境内へ入る前に、門の木組みを見上げてみよう。",
@@ -1856,9 +1856,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:node:2496164448",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2025-07-03T01:16:20Z",
           "source_url": "https://www.openstreetmap.org/node/2496164448"
         }
       ],
@@ -1868,7 +1868,7 @@
       "types": [
         "buddhist_temple"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -6271,16 +6271,16 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:18+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:way:1128004532",
-          "source_updated_at": "2026-08-21 23:59:04+00:00",
+          "source_updated_at": "2026-08-21T23:59:04Z",
           "source_url": "https://www.openstreetmap.org/way/1128004532"
         },
         {
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-12-18T22:44:19+00:00",
+          "retrieved_at": "2027-01-01T00:26:11+00:00",
           "source_id": "wikidata:Q11392844",
           "source_updated_at": "2024-01-02T00:02:06Z",
           "source_url": "https://www.wikidata.org/wiki/Q11392844"
@@ -6292,7 +6292,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-18T22:44:20+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -9408,7 +9408,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "層",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:171048592",
       "interestReason": "谷沢川沿いへ降りると、地表の街並みから渓谷へ。谷の斜面に露出した地層が、水に削られてきた地形を見せている。",
@@ -9427,9 +9427,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:way:171048592",
-          "source_updated_at": "2026-08-16 01:08:51+00:00",
+          "source_updated_at": "2026-08-16T01:08:51Z",
           "source_url": "https://www.openstreetmap.org/way/171048592"
         }
       ],
@@ -9439,7 +9439,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -10886,7 +10886,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "崖",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:233044925",
       "interestReason": "眺望広場で多摩川から国分寺崖線まで見渡せる。川向きの空の広さを、ひと休みしながら眺めてみよう。",
@@ -10905,9 +10905,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:way:233044925",
-          "source_updated_at": "2026-08-21 23:59:04+00:00",
+          "source_updated_at": "2026-08-21T23:59:04Z",
           "source_url": "https://www.openstreetmap.org/way/233044925"
         }
       ],
@@ -10917,7 +10917,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:43:11+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -11817,7 +11817,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "塔",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:27620248",
       "interestReason": "中央広場の大階段を上がると、段を重ねたオリンピック記念塔が視界に入る。階段の下と上で見え方を比べてみよう。",
@@ -11836,9 +11836,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:way:27620248",
-          "source_updated_at": "2026-09-28 07:06:23+00:00",
+          "source_updated_at": "2026-09-28T07:06:23Z",
           "source_url": "https://www.openstreetmap.org/way/27620248"
         }
       ],
@@ -11848,7 +11848,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:34:14+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -12263,16 +12263,16 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:way:310920949",
-          "source_updated_at": "2023-09-13 06:38:42+00:00",
+          "source_updated_at": "2026-11-07T18:35:36Z",
           "source_url": "https://www.openstreetmap.org/way/310920949"
         },
         {
           "attribution": "Wikidata contributors",
           "license": "CC0-1.0",
           "provider": "wikidata",
-          "retrieved_at": "2026-12-18T22:44:19+00:00",
+          "retrieved_at": "2027-01-01T00:26:11+00:00",
           "source_id": "wikidata:Q21480958",
           "source_updated_at": "2026-10-23T02:41:45Z",
           "source_url": "https://www.wikidata.org/wiki/Q21480958"
@@ -12284,7 +12284,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-18T22:44:20+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -12305,7 +12305,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "美",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:32203169",
       "interestReason": "砧公園の東側に世田谷美術館がある。木立になじむように横にのびる、内井昭蔵設計の建物を園路から眺められる。",
@@ -12324,9 +12324,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:way:32203169",
-          "source_updated_at": "2026-09-30 07:23:10+00:00",
+          "source_updated_at": "2026-09-30T07:23:10Z",
           "source_url": "https://www.openstreetmap.org/way/32203169"
         }
       ],
@@ -12336,7 +12336,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:49:31+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -12564,7 +12564,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "堤",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:326480266",
       "interestReason": "玉堤の多摩川河川敷にある公園。堤防の足元に遊び場と原っぱが広がり、岸に向かって視界が開ける。",
@@ -12583,9 +12583,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:way:326480266",
-          "source_updated_at": "2018-06-06 10:01:38+00:00",
+          "source_updated_at": "2018-06-06T10:01:38Z",
           "source_url": "https://www.openstreetmap.org/way/326480266"
         }
       ],
@@ -12595,7 +12595,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T15:02:26+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -20330,7 +20330,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "貝",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:91387333",
       "interestReason": "園内の野毛大塚古墳は、上から見ると帆立貝に似た形。丸い盛り土のそばに回り、そのふくらみを見上げてみよう。",
@@ -20349,9 +20349,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2027-01-01T00:26:09+00:00",
           "source_id": "osm:way:91387333",
-          "source_updated_at": "2020-09-16 10:45:37+00:00",
+          "source_updated_at": "2020-09-16T10:45:37Z",
           "source_url": "https://www.openstreetmap.org/way/91387333"
         }
       ],
@@ -20361,7 +20361,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2027-01-01T00:26:12+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 245,
+  "revision": 246,
   "schema_version": 1
 }
