@@ -790,7 +790,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "泉",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:node:11834476539",
       "interestReason": "駅前から森に入ると、湧水をたたえた池が木々の間に現れる。",
@@ -809,9 +809,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:node:11834476539",
-          "source_updated_at": "2024-04-21T07:57:08+00:00",
+          "source_updated_at": "2024-04-21T07:57:08Z",
           "source_url": "https://www.openstreetmap.org/node/11834476539"
         }
       ],
@@ -821,7 +821,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -959,7 +959,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "匙",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:12113955547",
       "interestReason": "駒沢のネパール料理店。ダルの豆スープとおかずをご飯に少しずつ混ぜ、ひと匙ごとに味を変えて楽しむダルバート。",
@@ -978,9 +978,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:07+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:node:12113955547",
-          "source_updated_at": "2026-05-28 17:16:25+00:00",
+          "source_updated_at": "2026-05-28T17:16:25Z",
           "source_url": "https://www.openstreetmap.org/node/12113955547"
         }
       ],
@@ -990,7 +990,7 @@
       "types": [
         "restaurant"
       ],
-      "updated_at": "2026-11-24T12:43:11+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -1335,7 +1335,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "焙",
-      "discoveryScore": 0,
+      "discoveryScore": 59,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:node:13788716901",
       "interestReason": "池田山のベーカリーで、店内仕込みのパンと自家焙煎のコーヒーを一緒に味わえる。",
@@ -1392,9 +1392,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:08+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:node:13788716901",
-          "source_updated_at": "2026-05-10 15:57:06+00:00",
+          "source_updated_at": "2026-05-10T15:57:06Z",
           "source_url": "https://www.openstreetmap.org/node/13788716901"
         }
       ],
@@ -1404,7 +1404,7 @@
       "types": [
         "bakery"
       ],
-      "updated_at": "2026-11-24T12:25:24+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -6313,7 +6313,7 @@
       },
       "created_at": "2026-11-24T12:11:54+00:00",
       "destinationClue": "祠",
-      "discoveryScore": 78,
+      "discoveryScore": 60,
       "discovery_reason": "公開の散策地点・見どころを出典と地図で確認",
       "id": "osm:way:1159770357",
       "interestReason": "谷のくぼみに残る弁天池。小さな祠のそばで池の眺めを楽しもう。",
@@ -6332,9 +6332,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-24T12:11:54+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:1159770357",
-          "source_updated_at": "2025-06-21T08:46:17+00:00",
+          "source_updated_at": "2025-06-21T08:46:17Z",
           "source_url": "https://www.openstreetmap.org/way/1159770357"
         }
       ],
@@ -6344,7 +6344,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -6990,7 +6990,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "霧",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:135154427",
       "interestReason": "しながわ中央公園には「霧の噴水広場」と「山の噴水広場」がある。芝生を挟んで、水を使った二つの広場を探してみよう。",
@@ -7029,9 +7029,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:135154427",
-          "source_updated_at": "2023-09-13 06:38:40+00:00",
+          "source_updated_at": "2023-09-13T06:38:40Z",
           "source_url": "https://www.openstreetmap.org/way/135154427"
         }
       ],
@@ -7041,7 +7041,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -7767,7 +7767,7 @@
       },
       "created_at": "2026-11-12T07:00:41+00:00",
       "destinationClue": "池",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "自治体・管理者の施設案内を確認",
       "id": "osm:way:147617674",
       "interestReason": "高台から斜面を下ると池が現れる。上と下で庭の表情を見比べよう。",
@@ -7824,9 +7824,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-12T07:00:41+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:147617674",
-          "source_updated_at": "2025-07-04 15:32:53+00:00",
+          "source_updated_at": "2025-07-04T15:32:53Z",
           "source_url": "https://www.openstreetmap.org/way/147617674"
         }
       ],
@@ -7836,7 +7836,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -9165,7 +9165,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "門",
-      "discoveryScore": 65,
+      "discoveryScore": 61,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:169889988",
       "interestReason": "住宅街の角で出会う薬医門。門をくぐると、肥後細川家の下屋敷の跡に池を一周できる庭が広がる。",
@@ -9204,9 +9204,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:169889988",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2023-09-13T06:38:41Z",
           "source_url": "https://www.openstreetmap.org/way/169889988"
         }
       ],
@@ -9216,7 +9216,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:43:11+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -9327,7 +9327,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "樹",
-      "discoveryScore": 65,
+      "discoveryScore": 61,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:170295471",
       "interestReason": "林業試験場だった森の園路で、空を覆う大きな木々を見上げてみよう。",
@@ -9375,9 +9375,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:170295471",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2023-10-31T09:13:42Z",
           "source_url": "https://www.openstreetmap.org/way/170295471"
         }
       ],
@@ -9387,7 +9387,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -10116,7 +10116,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "田",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:191020434",
       "interestReason": "散歩道から公園の真ん中の弁天池を眺めてみよう。この池は昔、碑文谷村の田んぼをうるおすため池だった。",
@@ -10135,9 +10135,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:15+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:191020434",
-          "source_updated_at": "2025-07-15 05:52:51+00:00",
+          "source_updated_at": "2025-07-15T05:52:51Z",
           "source_url": "https://www.openstreetmap.org/way/191020434"
         }
       ],
@@ -10147,7 +10147,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T13:43:09+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -11765,7 +11765,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "墳",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:270138600",
       "interestReason": "丘の園路には古墳がいくつも並ぶ。案内板を手がかりに、木々に覆われた盛り土の輪郭をたどろう。",
@@ -11784,9 +11784,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:270138600",
-          "source_updated_at": "2024-04-21 08:01:04+00:00",
+          "source_updated_at": "2024-04-21T08:01:04Z",
           "source_url": "https://www.openstreetmap.org/way/270138600"
         }
       ],
@@ -11796,7 +11796,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:25:24+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -11869,7 +11869,7 @@
       },
       "created_at": "2026-11-07T23:40:27+00:00",
       "destinationClue": "馬",
-      "discoveryScore": 65,
+      "discoveryScore": 61,
       "discovery_reason": "既存の編集選定",
       "id": "osm:way:27719790",
       "interestReason": "池のほとり、千束八幡神社の近くに名馬・池月の像が立つ。水辺の景色の中に馬の姿を探してみよう。",
@@ -11888,9 +11888,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-06T15:54:59.634389+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:27719790",
-          "source_updated_at": "2026-11-06T15:38:06Z",
+          "source_updated_at": "2025-07-02T00:16:38Z",
           "source_url": "https://www.openstreetmap.org/way/27719790"
         }
       ],
@@ -11900,7 +11900,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:25:24+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -12616,7 +12616,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "筆",
-      "discoveryScore": 0,
+      "discoveryScore": 61,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:331512370",
       "interestReason": "評論家・徳富蘇峰の居宅だった「山王草堂」の跡。入口の二本のイチョウを過ぎると、池と流れのある庭が広がる。",
@@ -12646,9 +12646,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:16+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:331512370",
-          "source_updated_at": "2025-11-30 09:49:49+00:00",
+          "source_updated_at": "2025-11-30T09:49:49Z",
           "source_url": "https://www.openstreetmap.org/way/331512370"
         }
       ],
@@ -12658,7 +12658,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-12-15T14:42:23+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -16038,7 +16038,7 @@
       },
       "created_at": "2026-11-12T07:00:41+00:00",
       "destinationClue": "歌",
-      "discoveryScore": 78,
+      "discoveryScore": 61,
       "discovery_reason": "自治体・管理者の施設案内を確認",
       "id": "osm:way:570672664",
       "interestReason": "旧正田邸の跡にできた庭。園名には「ねむの木の子守歌」が残る。",
@@ -16095,9 +16095,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-12T07:00:41+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:570672664",
-          "source_updated_at": "2023-09-13 06:38:43+00:00",
+          "source_updated_at": "2023-09-13T06:38:43Z",
           "source_url": "https://www.openstreetmap.org/way/570672664"
         }
       ],
@@ -16107,7 +16107,7 @@
       "types": [
         "park"
       ],
-      "updated_at": "2026-11-24T12:11:54+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -17767,7 +17767,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "参",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:669621505",
       "interestReason": "碑文谷八幡宮の長い参道を歩いてみよう。住宅街から鳥居をくぐると、木々の続く道が境内へと導いてくれる。",
@@ -17786,9 +17786,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:17+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:669621505",
-          "source_updated_at": "2025-07-23 08:39:48+00:00",
+          "source_updated_at": "2025-07-23T08:39:48Z",
           "source_url": "https://www.openstreetmap.org/way/669621505"
         }
       ],
@@ -17798,7 +17798,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-12-15T14:46:13+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -17882,7 +17882,7 @@
       },
       "created_at": "2026-11-08T02:31:20+00:00",
       "destinationClue": "望",
-      "discoveryScore": 0,
+      "discoveryScore": 60,
       "discovery_reason": "管理者が出典を確認",
       "id": "osm:way:670892103",
       "interestReason": "鳥居から階段を上がると、多摩川に向いた見晴台がある。空が澄んでいれば、川の先に富士山が見えることも。",
@@ -17901,9 +17901,9 @@
           "attribution": "© OpenStreetMap contributors",
           "license": "ODbL-1.0",
           "provider": "osm",
-          "retrieved_at": "2026-11-08T02:31:17+00:00",
+          "retrieved_at": "2027-01-02T00:40:12+00:00",
           "source_id": "osm:way:670892103",
-          "source_updated_at": "2024-03-26 10:50:50+00:00",
+          "source_updated_at": "2024-03-26T10:50:50Z",
           "source_url": "https://www.openstreetmap.org/way/670892103"
         }
       ],
@@ -17913,7 +17913,7 @@
       "types": [
         "shinto_shrine"
       ],
-      "updated_at": "2026-11-24T12:43:11+00:00"
+      "updated_at": "2027-01-02T00:40:14+00:00"
     },
     {
       "admissionRequired": false,
@@ -21474,6 +21474,6 @@
       "updated_at": "2026-12-15T14:42:23+00:00"
     }
   ],
-  "revision": 246,
+  "revision": 247,
   "schema_version": 1
 }
